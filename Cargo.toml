@@ -1,0 +1,35 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Stompdeck Editor — Cargo workspace
+# Copyright (C) 2026 Micca Dev
+#
+# The device library, the shared look, the installer and the app. Package details shared by every
+# crate and the release profile live here.
+#
+# This program is free software: you can redistribute it and/or modify it under the terms of
+# the GNU General Public License, version 3 or (at your option) any later version.
+# See the LICENSE file for details.
+
+[workspace]
+resolver = "2"
+members = [
+    "src/stompdeck-core",
+    "src/stompdeck-look",
+    "src/stompdeck-setup",
+    "src/stompdeck-ui",
+]
+
+[workspace.package]
+version = "0.0.1"
+edition = "2024"
+# egui and eframe 0.38 need Rust 1.95 or newer.
+rust-version = "1.95"
+license = "GPL-3.0-or-later"
+authors = ["Micca Dev"]
+# Shown in About, the installer and the Windows Apps entry, and used by the update check.
+repository = "https://github.com/miccadev/stompdeck"
+
+[profile.release]
+# Whole-program optimisation and a single codegen unit make the exe smaller and faster.
+lto = "fat"
+codegen-units = 1
+strip = true

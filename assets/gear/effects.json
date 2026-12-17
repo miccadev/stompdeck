@@ -1,0 +1,2508 @@
+{
+ "models": [
+  {
+   "name": "Cry Wah",
+   "wire": "wah.CRY WAH",
+   "sub": null,
+   "tag": "WAH",
+   "c1": "#8E6BFF",
+   "c2": "#3A2293",
+   "ink": "#F4EEFF",
+   "motif": "none",
+   "kstyle": "jewel",
+   "shape": "treadle",
+   "finish": "gloss",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Wah Lvl",
+     "v": 0.333
+    },
+    {
+     "label": "Pedal",
+     "v": 0
+    }
+   ]
+  },
+  {
+   "name": "Clyde Wah",
+   "wire": "wah.CLYDEWAH",
+   "sub": null,
+   "tag": "WAH",
+   "c1": "#7C55F0",
+   "c2": "#35208A",
+   "ink": "#F4EEFF",
+   "motif": "none",
+   "kstyle": "jewel",
+   "shape": "treadle",
+   "finish": "sparkle",
+   "stripe": "#F4EEFF",
+   "knobs": [
+    {
+     "label": "Wah Lvl",
+     "v": 0.333
+    },
+    {
+     "label": "Pedal",
+     "v": 0
+    }
+   ]
+  },
+  {
+   "name": "Full Range",
+   "wire": "wah.FULLRANG",
+   "sub": null,
+   "tag": "WAH",
+   "c1": "#BD8EF6",
+   "c2": "#6B0CDF",
+   "ink": "#14161A",
+   "motif": "none",
+   "kstyle": "jewel",
+   "shape": "treadle",
+   "finish": "hammer",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Wah Lvl",
+     "v": 0.333
+    },
+    {
+     "label": "Pedal",
+     "v": 0
+    }
+   ]
+  },
+  {
+   "name": "Main Squeeze",
+   "wire": "cmpr.DIGICOMP",
+   "sub": null,
+   "tag": "COMP",
+   "c1": "#2BD3C0",
+   "c2": "#0B6A62",
+   "ink": "#EFFFFC",
+   "motif": "squeeze",
+   "kstyle": "chrome",
+   "shape": "std",
+   "finish": "gloss",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Level",
+     "v": 0.707
+    },
+    {
+     "label": "Attack",
+     "v": 0
+    },
+    {
+     "label": "Tone",
+     "v": 0.505
+    },
+    {
+     "label": "Sustain",
+     "v": 0.505
+    }
+   ]
+  },
+  {
+   "name": "Blue Compressor",
+   "wire": "cmpr.CS COMP",
+   "sub": null,
+   "tag": "COMP",
+   "c1": "#22C3B2",
+   "c2": "#0B6A62",
+   "ink": "#EFFFFC",
+   "motif": "squeeze",
+   "kstyle": "chrome",
+   "shape": "std",
+   "finish": "sparkle",
+   "stripe": "#EFFFFC",
+   "knobs": [
+    {
+     "label": "Level",
+     "v": 0.707
+    },
+    {
+     "label": "Sustain",
+     "v": 0.354
+    },
+    {
+     "label": "Attack",
+     "v": 0
+    }
+   ]
+  },
+  {
+   "name": "Red Compressor",
+   "wire": "cmpr.DYNOCOMP",
+   "sub": null,
+   "tag": "COMP",
+   "c1": "#4DDBE0",
+   "c2": "#127E81",
+   "ink": "#14161A",
+   "motif": "squeeze",
+   "kstyle": "chrome",
+   "shape": "std",
+   "finish": "hammer",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Output",
+     "v": 1
+    },
+    {
+     "label": "Sens",
+     "v": 0.657
+    }
+   ]
+  },
+  {
+   "name": "Screamer",
+   "wire": "dist.SCREAMER",
+   "sub": null,
+   "tag": "DRIVE",
+   "c1": "#FF6440",
+   "c2": "#B3231A",
+   "ink": "#FFF1E6",
+   "motif": "flame",
+   "kstyle": "skirt",
+   "shape": "std",
+   "finish": "gloss",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Drive",
+     "v": 0.505
+    },
+    {
+     "label": "Level",
+     "v": 0.657
+    },
+    {
+     "label": "Tone",
+     "v": 0.707
+    }
+   ]
+  },
+  {
+   "name": "Eight-Oh-Eight",
+   "wire": "dist.808",
+   "sub": null,
+   "tag": "DRIVE",
+   "c1": "#2BB3C0",
+   "c2": "#0E5E66",
+   "ink": "#F0FFFF",
+   "motif": "flame",
+   "kstyle": "skirt",
+   "shape": "std",
+   "finish": "sparkle",
+   "stripe": "#F0FFFF",
+   "knobs": [
+    {
+     "label": "Drive",
+     "v": 0.707
+    },
+    {
+     "label": "Level",
+     "v": 0.606
+    },
+    {
+     "label": "Tone",
+     "v": 0.909
+    }
+   ]
+  },
+  {
+   "name": "TS Modded",
+   "wire": "dist.TS MOD",
+   "sub": null,
+   "tag": "DRIVE",
+   "c1": "#4A5BC4",
+   "c2": "#1E2766",
+   "ink": "#EEF0FF",
+   "motif": "flame",
+   "kstyle": "skirt",
+   "shape": "std",
+   "finish": "hammer",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Drive",
+     "v": 0.758
+    },
+    {
+     "label": "Level",
+     "v": 0.707
+    },
+    {
+     "label": "Tone",
+     "v": 0.909
+    }
+   ]
+  },
+  {
+   "name": "Supreme Overdrive",
+   "wire": "dist.SD ODRV",
+   "sub": null,
+   "tag": "DRIVE",
+   "c1": "#E86A92",
+   "c2": "#8E1F48",
+   "ink": "#FFF0F5",
+   "motif": "flame",
+   "kstyle": "skirt",
+   "shape": "std",
+   "finish": "matte",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Level",
+     "v": 0.303
+    },
+    {
+     "label": "Drive",
+     "v": 0.707
+    },
+    {
+     "label": "Tone",
+     "v": 0.758
+    }
+   ]
+  },
+  {
+   "name": "Over Overdrive",
+   "wire": "dist.OD ODRV",
+   "sub": null,
+   "tag": "DRIVE",
+   "c1": "#F2F2EE",
+   "c2": "#A9AAA3",
+   "ink": "#1C1D20",
+   "motif": "flame",
+   "kstyle": "skirt",
+   "shape": "std",
+   "finish": "brushed",
+   "stripe": "#1C1D20",
+   "knobs": [
+    {
+     "label": "Level",
+     "v": 0.455
+    },
+    {
+     "label": "Drive",
+     "v": 0.758
+    }
+   ]
+  },
+  {
+   "name": "Who Do Drive",
+   "wire": "dist.SPARKDRV",
+   "sub": null,
+   "tag": "DRIVE",
+   "c1": "#7C55F0",
+   "c2": "#35208A",
+   "ink": "#F4EEFF",
+   "motif": "flame",
+   "kstyle": "skirt",
+   "shape": "std",
+   "finish": "gloss",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Gain",
+     "v": 0.606
+    },
+    {
+     "label": "Tone",
+     "v": 0.505
+    },
+    {
+     "label": "Clean",
+     "v": 0.253
+    },
+    {
+     "label": "Volume",
+     "v": 0.505
+    }
+   ]
+  },
+  {
+   "name": "Driven Over",
+   "wire": "dist.GUY ODRV",
+   "sub": null,
+   "tag": "DRIVE",
+   "c1": "#FF8A1F",
+   "c2": "#B34A06",
+   "ink": "#2A1203",
+   "motif": "flame",
+   "kstyle": "skirt",
+   "shape": "std",
+   "finish": "sparkle",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Level",
+     "v": 0.505
+    },
+    {
+     "label": "Gain",
+     "v": 0.606
+    }
+   ]
+  },
+  {
+   "name": "DOD 250",
+   "wire": "dist.DOD 250",
+   "sub": null,
+   "tag": "DIST",
+   "c1": "#1FB5A0",
+   "c2": "#0B5E54",
+   "ink": "#ECFFFB",
+   "motif": "flame",
+   "kstyle": "skirt",
+   "shape": "std",
+   "finish": "hammer",
+   "stripe": "#ECFFFB",
+   "knobs": [
+    {
+     "label": "Gain",
+     "v": 0.707
+    },
+    {
+     "label": "Level",
+     "v": 0.505
+    }
+   ]
+  },
+  {
+   "name": "Redline",
+   "wire": "dist.REDLINE",
+   "sub": null,
+   "tag": "DIST",
+   "c1": "#C8102E",
+   "c2": "#5E0712",
+   "ink": "#FFE6E9",
+   "motif": "flame",
+   "kstyle": "skirt",
+   "shape": "std",
+   "finish": "matte",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Gain",
+     "v": 0.606
+    },
+    {
+     "label": "Low",
+     "v": 0.505
+    },
+    {
+     "label": "High",
+     "v": 0.505
+    },
+    {
+     "label": "Level",
+     "v": 0.808
+    }
+   ]
+  },
+  {
+   "name": "Amp Driver",
+   "wire": "dist.AMPDRIVR",
+   "sub": null,
+   "tag": "DRIVE",
+   "c1": "#2B2D33",
+   "c2": "#0E0F12",
+   "ink": "#FF8A4C",
+   "motif": "flame",
+   "kstyle": "skirt",
+   "shape": "std",
+   "finish": "brushed",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Gain",
+     "v": 0.758
+    },
+    {
+     "label": "Mid Bst",
+     "v": 0.505
+    },
+    {
+     "label": "Level",
+     "v": 0.253
+    }
+   ]
+  },
+  {
+   "name": "Anxiety Disorder",
+   "wire": "dist.OC DRIVE",
+   "sub": null,
+   "tag": "DRIVE",
+   "c1": "#F25C8E",
+   "c2": "#8E1F48",
+   "ink": "#FFF0F5",
+   "motif": "flame",
+   "kstyle": "skirt",
+   "shape": "std",
+   "finish": "gloss",
+   "stripe": "#FFF0F5",
+   "knobs": [
+    {
+     "label": "Volume",
+     "v": 0.707
+    },
+    {
+     "label": "Tone",
+     "v": 1
+    },
+    {
+     "label": "Drive",
+     "v": 0.707
+    },
+    {
+     "label": "HP/LP",
+     "v": 0
+    }
+   ]
+  },
+  {
+   "name": "Rodent",
+   "wire": "dist.RODENT",
+   "sub": null,
+   "tag": "DIST",
+   "c1": "#34373F",
+   "c2": "#111216",
+   "ink": "#FF7A4D",
+   "motif": "flame",
+   "kstyle": "bold",
+   "shape": "std",
+   "finish": "matte",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Dist",
+     "v": 0.505
+    },
+    {
+     "label": "Filter",
+     "v": 0.303
+    },
+    {
+     "label": "Volume",
+     "v": 0.859
+    }
+   ]
+  },
+  {
+   "name": "MX Distortion",
+   "wire": "dist.MX DIST",
+   "sub": null,
+   "tag": "DIST",
+   "c1": "#E0E4EA",
+   "c2": "#8D939C",
+   "ink": "#14161A",
+   "motif": "flame",
+   "kstyle": "skirt",
+   "shape": "std",
+   "finish": "hammer",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Output",
+     "v": 0.808
+    },
+    {
+     "label": "Dist",
+     "v": 0.758
+    }
+   ]
+  },
+  {
+   "name": "Orange Distortion",
+   "wire": "dist.DS DIST",
+   "sub": null,
+   "tag": "DIST",
+   "c1": "#1E2A55",
+   "c2": "#0A1028",
+   "ink": "#FF8A2B",
+   "motif": "flame",
+   "kstyle": "skirt",
+   "shape": "std",
+   "finish": "matte",
+   "stripe": "#FF8A2B",
+   "knobs": [
+    {
+     "label": "Tone",
+     "v": 0.606
+    },
+    {
+     "label": "Dist",
+     "v": 0.758
+    },
+    {
+     "label": "Level",
+     "v": 0.323
+    }
+   ]
+  },
+  {
+   "name": "Grunge",
+   "wire": "dist.GRUNGE",
+   "sub": null,
+   "tag": "DIST",
+   "c1": "#6B7A3A",
+   "c2": "#2E3618",
+   "ink": "#F4F7E6",
+   "motif": "flame",
+   "kstyle": "skirt",
+   "shape": "std",
+   "finish": "brushed",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Loud",
+     "v": 0.707
+    },
+    {
+     "label": "Butt",
+     "v": 0.505
+    },
+    {
+     "label": "Face",
+     "v": 0.505
+    },
+    {
+     "label": "Grunge",
+     "v": 0.606
+    }
+   ]
+  },
+  {
+   "name": "Zone",
+   "wire": "dist.ZONE",
+   "sub": null,
+   "tag": "DIST",
+   "c1": "#E8452E",
+   "c2": "#5E1209",
+   "ink": "#FFE9DF",
+   "motif": "flame",
+   "kstyle": "bold",
+   "shape": "wide",
+   "finish": "hammer",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Gain",
+     "v": 0.606
+    },
+    {
+     "label": "Mid Fq",
+     "v": 1
+    },
+    {
+     "label": "Level",
+     "v": 0.808
+    },
+    {
+     "label": "Low",
+     "v": 0.505
+    },
+    {
+     "label": "Mid",
+     "v": 0.722
+    },
+    {
+     "label": "High",
+     "v": 0.505
+    }
+   ]
+  },
+  {
+   "name": "Death Metal",
+   "wire": "dist.DEATH",
+   "sub": null,
+   "tag": "DIST",
+   "c1": "#1E1F24",
+   "c2": "#050507",
+   "ink": "#FF3B3B",
+   "motif": "flame",
+   "kstyle": "skirt",
+   "shape": "std",
+   "finish": "sparkle",
+   "stripe": "#FF3B3B",
+   "knobs": [
+    {
+     "label": "Level",
+     "v": 0.657
+    },
+    {
+     "label": "Low",
+     "v": 0.505
+    },
+    {
+     "label": "Mid",
+     "v": 0.556
+    },
+    {
+     "label": "High",
+     "v": 0.505
+    }
+   ]
+  },
+  {
+   "name": "Gonkulator",
+   "wire": "dist.GONKULTR",
+   "sub": null,
+   "tag": "DIST",
+   "c1": "#3FB8A8",
+   "c2": "#14605A",
+   "ink": "#EFFFFC",
+   "motif": "flame",
+   "kstyle": "skirt",
+   "shape": "std",
+   "finish": "hammer",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Suck",
+     "v": 0.808
+    },
+    {
+     "label": "Smear",
+     "v": 1
+    },
+    {
+     "label": "Gunk",
+     "v": 1
+    },
+    {
+     "label": "Heave",
+     "v": 0.707
+    }
+   ]
+  },
+  {
+   "name": "8tavia",
+   "wire": "dist.8TAVIA",
+   "sub": null,
+   "tag": "DRIVE",
+   "c1": "#2E86FF",
+   "c2": "#123F8C",
+   "ink": "#EEF5FF",
+   "motif": "flame",
+   "kstyle": "skirt",
+   "shape": "std",
+   "finish": "matte",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Volume",
+     "v": 0.404
+    },
+    {
+     "label": "Drive",
+     "v": 0.707
+    }
+   ]
+  },
+  {
+   "name": "Later Fuzz",
+   "wire": "dist.FUZZLATR",
+   "sub": null,
+   "tag": "FUZZ",
+   "c1": "#C0C6CF",
+   "c2": "#6B717A",
+   "ink": "#14161A",
+   "motif": "flame",
+   "kstyle": "skirt",
+   "shape": "std",
+   "finish": "brushed",
+   "stripe": "#14161A",
+   "knobs": [
+    {
+     "label": "Fuzz",
+     "v": 0.758
+    },
+    {
+     "label": "Volume",
+     "v": 0.303
+    },
+    {
+     "label": "Lse/Tgt",
+     "v": 1
+    },
+    {
+     "label": "Tone",
+     "v": 0.859
+    }
+   ]
+  },
+  {
+   "name": "DOD Classic Fuzz",
+   "wire": "dist.CLASCFUZ",
+   "sub": null,
+   "tag": "FUZZ",
+   "c1": "#9B59D0",
+   "c2": "#45216B",
+   "ink": "#F6EEFF",
+   "motif": "flame",
+   "kstyle": "skirt",
+   "shape": "std",
+   "finish": "gloss",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Volume",
+     "v": 0.606
+    },
+    {
+     "label": "Tone",
+     "v": 0.606
+    },
+    {
+     "label": "Fuzz",
+     "v": 0.808
+    }
+   ]
+  },
+  {
+   "name": "Face Fuzz",
+   "wire": "dist.FUZZYFAC",
+   "sub": null,
+   "tag": "FUZZ",
+   "c1": "#3A6FD8",
+   "c2": "#16306B",
+   "ink": "#EEF3FF",
+   "motif": "flame",
+   "kstyle": "skirt",
+   "shape": "std",
+   "finish": "sparkle",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Volume",
+     "v": 0.505
+    },
+    {
+     "label": "Fuzz",
+     "v": 0.909
+    }
+   ]
+  },
+  {
+   "name": "Big Pi",
+   "wire": "dist.BIG PI",
+   "sub": null,
+   "tag": "FUZZ",
+   "c1": "#FFB15C",
+   "c2": "#C2541A",
+   "ink": "#2A1205",
+   "motif": "flame",
+   "kstyle": "chicken",
+   "shape": "std",
+   "finish": "hammer",
+   "stripe": "#2A1205",
+   "knobs": [
+    {
+     "label": "Volume",
+     "v": 0.354
+    },
+    {
+     "label": "Tone",
+     "v": 0.505
+    },
+    {
+     "label": "Sustain",
+     "v": 0.758
+    }
+   ]
+  },
+  {
+   "name": "EQ",
+   "wire": "eq.EQ",
+   "sub": null,
+   "tag": "EQ",
+   "c1": "#DCE2EA",
+   "c2": "#8E98A7",
+   "ink": "#18202B",
+   "motif": "eq",
+   "kstyle": "trim",
+   "shape": "wide",
+   "finish": "brushed",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Low",
+     "v": 0.5
+    },
+    {
+     "label": "Freq",
+     "v": 0.243
+    },
+    {
+     "label": "Width",
+     "v": 0.5
+    },
+    {
+     "label": "Mid",
+     "v": 0.5
+    },
+    {
+     "label": "Mid Fq",
+     "v": 0.622
+    },
+    {
+     "label": "Width",
+     "v": 0.5
+    },
+    {
+     "label": "High",
+     "v": 0.5
+    },
+    {
+     "label": "Freq",
+     "v": 0.5
+    },
+    {
+     "label": "Width",
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "name": "Silencer Gate",
+   "wire": "gate.GATE",
+   "sub": null,
+   "tag": "GATE",
+   "c1": "#5E6676",
+   "c2": "#262A33",
+   "ink": "#F1F3F7",
+   "motif": "gate",
+   "kstyle": "bold",
+   "shape": "std",
+   "finish": "matte",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Thresh",
+     "v": 0.404
+    },
+    {
+     "label": "Attack",
+     "v": 0
+    },
+    {
+     "label": "Release",
+     "v": 0
+    },
+    {
+     "label": "Atten",
+     "v": 1
+    }
+   ]
+  },
+  {
+   "name": "Swell",
+   "wire": "gate.SWELL",
+   "sub": null,
+   "tag": "GATE",
+   "c1": "#70768F",
+   "c2": "#2A2E3C",
+   "ink": "#FFF4E8",
+   "motif": "gate",
+   "kstyle": "bold",
+   "shape": "std",
+   "finish": "sparkle",
+   "stripe": "#FFF4E8",
+   "knobs": [
+    {
+     "label": "Attack",
+     "v": 1
+    },
+    {
+     "label": "Release",
+     "v": 0
+    },
+    {
+     "label": "Atten",
+     "v": 1
+    },
+    {
+     "label": "Sens",
+     "v": 0.202
+    }
+   ]
+  },
+  {
+   "name": "CE Chorus",
+   "wire": "mod.CECHORUS",
+   "sub": "Chorus",
+   "tag": "CHORUS",
+   "c1": "#4CD0F0",
+   "c2": "#087E9B",
+   "ink": "#14161A",
+   "motif": "waves",
+   "kstyle": "jewel",
+   "shape": "std",
+   "finish": "gloss",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Speed",
+     "v": 0.152
+    },
+    {
+     "label": "Depth",
+     "v": 0.707
+    }
+   ]
+  },
+  {
+   "name": "Danish Chorus",
+   "wire": "mod.TCCHORUS",
+   "sub": "Chorus",
+   "tag": "CHORUS",
+   "c1": "#68CDF3",
+   "c2": "#0A89B8",
+   "ink": "#14161A",
+   "motif": "waves",
+   "kstyle": "jewel",
+   "shape": "std",
+   "finish": "sparkle",
+   "stripe": "#14161A",
+   "knobs": [
+    {
+     "label": "Speed",
+     "v": 0.253
+    },
+    {
+     "label": "Intens",
+     "v": 1
+    },
+    {
+     "label": "Width",
+     "v": 0.758
+    }
+   ]
+  },
+  {
+   "name": "Pearl Chorus",
+   "wire": "mod.CHORUS",
+   "sub": "Chorus",
+   "tag": "CHORUS",
+   "c1": "#84CEF5",
+   "c2": "#0B90D5",
+   "ink": "#14161A",
+   "motif": "waves",
+   "kstyle": "jewel",
+   "shape": "std",
+   "finish": "hammer",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Speed",
+     "v": 0.202
+    },
+    {
+     "label": "Depth",
+     "v": 0.707
+    },
+    {
+     "label": "Level",
+     "v": 0.758
+    },
+    {
+     "label": "Wave",
+     "v": 0
+    }
+   ]
+  },
+  {
+   "name": "Glisten Chorus",
+   "wire": "mod.GLISCHRS",
+   "sub": "Chorus",
+   "tag": "CHORUS",
+   "c1": "#4FB4FF",
+   "c2": "#1A5FB8",
+   "ink": "#F0F8FF",
+   "motif": "waves",
+   "kstyle": "jewel",
+   "shape": "std",
+   "finish": "sparkle",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Speed",
+     "v": 0.202
+    },
+    {
+     "label": "Depth",
+     "v": 0.707
+    },
+    {
+     "label": "Level",
+     "v": 0.707
+    }
+   ]
+  },
+  {
+   "name": "Multi Chorus",
+   "wire": "mod.MULTCHRS",
+   "sub": "Chorus",
+   "tag": "CHORUS",
+   "c1": "#68AFF3",
+   "c2": "#0A63B8",
+   "ink": "#14161A",
+   "motif": "waves",
+   "kstyle": "jewel",
+   "shape": "std",
+   "finish": "brushed",
+   "stripe": "#14161A",
+   "knobs": [
+    {
+     "label": "Speed",
+     "v": 0.202
+    },
+    {
+     "label": "Depth",
+     "v": 0.808
+    },
+    {
+     "label": "Level",
+     "v": 0.707
+    },
+    {
+     "label": "Wave",
+     "v": 0
+    }
+   ]
+  },
+  {
+   "name": "Who Do Chorus",
+   "wire": "mod.VOO DOO",
+   "sub": "Chorus",
+   "tag": "CHORUS",
+   "c1": "#84B6F5",
+   "c2": "#0B64D5",
+   "ink": "#14161A",
+   "motif": "waves",
+   "kstyle": "jewel",
+   "shape": "std",
+   "finish": "gloss",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Speed",
+     "v": 0.152
+    },
+    {
+     "label": "Intens",
+     "v": 1
+    }
+   ]
+  },
+  {
+   "name": "Clone Chorus",
+   "wire": "mod.CLONE",
+   "sub": "Chorus",
+   "tag": "CHORUS",
+   "c1": "#4C88F0",
+   "c2": "#083E9B",
+   "ink": "#14161A",
+   "motif": "waves",
+   "kstyle": "jewel",
+   "shape": "std",
+   "finish": "sparkle",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Rate",
+     "v": 0.152
+    },
+    {
+     "label": "Depth",
+     "v": 0.707
+    }
+   ]
+  },
+  {
+   "name": "Flanger",
+   "wire": "mod.FLANGER",
+   "sub": "Flanger",
+   "tag": "FLANGER",
+   "c1": "#6E7BFF",
+   "c2": "#2A2F8F",
+   "ink": "#EEF0FF",
+   "motif": "sweep",
+   "kstyle": "chrome",
+   "shape": "std",
+   "finish": "gloss",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Speed",
+     "v": 0.202
+    },
+    {
+     "label": "Depth",
+     "v": 0.202
+    },
+    {
+     "label": "Regen",
+     "v": 0.707
+    },
+    {
+     "label": "Level",
+     "v": 0.707
+    },
+    {
+     "label": "Wave",
+     "v": 0
+    }
+   ]
+  },
+  {
+   "name": "Triggered Flanger",
+   "wire": "mod.TRIGFLNG",
+   "sub": "Flanger",
+   "tag": "FLANGER",
+   "c1": "#758FF0",
+   "c2": "#0F34BD",
+   "ink": "#14161A",
+   "motif": "sweep",
+   "kstyle": "chrome",
+   "shape": "std",
+   "finish": "sparkle",
+   "stripe": "#14161A",
+   "knobs": [
+    {
+     "label": "Speed",
+     "v": 0.202
+    },
+    {
+     "label": "Sens",
+     "v": 0.707
+    },
+    {
+     "label": "LFO St",
+     "v": 0.505
+    },
+    {
+     "label": "Level",
+     "v": 0.707
+    }
+   ]
+  },
+  {
+   "name": "Filter Flange",
+   "wire": "mod.FLTRFLNG",
+   "sub": "Flanger",
+   "tag": "FLANGER",
+   "c1": "#919DF3",
+   "c2": "#122BD9",
+   "ink": "#14161A",
+   "motif": "sweep",
+   "kstyle": "chrome",
+   "shape": "std",
+   "finish": "hammer",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Speed",
+     "v": 0.556
+    },
+    {
+     "label": "Depth",
+     "v": 0.101
+    },
+    {
+     "label": "Regen",
+     "v": 0.909
+    },
+    {
+     "label": "Freq",
+     "v": 0.606
+    }
+   ]
+  },
+  {
+   "name": "MX Flanger",
+   "wire": "mod.MX FLNGR",
+   "sub": "Flanger",
+   "tag": "FLANGER",
+   "c1": "#5A60ED",
+   "c2": "#0D13A0",
+   "ink": "#FFF4E8",
+   "motif": "sweep",
+   "kstyle": "chrome",
+   "shape": "std",
+   "finish": "matte",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Speed",
+     "v": 0.303
+    },
+    {
+     "label": "Width",
+     "v": 0.859
+    },
+    {
+     "label": "Regen",
+     "v": 0.808
+    },
+    {
+     "label": "Manual",
+     "v": 0.657
+    }
+   ]
+  },
+  {
+   "name": "EH Flanger",
+   "wire": "mod.EH FLNGR",
+   "sub": "Flanger",
+   "tag": "FLANGER",
+   "c1": "#7B75F0",
+   "c2": "#170FBD",
+   "ink": "#14161A",
+   "motif": "sweep",
+   "kstyle": "chrome",
+   "shape": "std",
+   "finish": "brushed",
+   "stripe": "#14161A",
+   "knobs": [
+    {
+     "label": "Rate",
+     "v": 0.152
+    },
+    {
+     "label": "Range",
+     "v": 0.455
+    },
+    {
+     "label": "Color",
+     "v": 1
+    }
+   ]
+  },
+  {
+   "name": "AD Flanger",
+   "wire": "mod.AD FLNGR",
+   "sub": "Flanger",
+   "tag": "FLANGER",
+   "c1": "#9E91F3",
+   "c2": "#2C12D9",
+   "ink": "#14161A",
+   "motif": "sweep",
+   "kstyle": "chrome",
+   "shape": "std",
+   "finish": "gloss",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Speed",
+     "v": 0.556
+    },
+    {
+     "label": "Enhance",
+     "v": 0.859
+    },
+    {
+     "label": "Range",
+     "v": 0.354
+    },
+    {
+     "label": "Manual",
+     "v": 0
+    },
+    {
+     "label": "Harm",
+     "v": 0
+    }
+   ]
+  },
+  {
+   "name": "Phaser Beam",
+   "wire": "mod.PHASER",
+   "sub": "Phaser",
+   "tag": "PHASER",
+   "c1": "#FF9A3D",
+   "c2": "#1A5FB8",
+   "ink": "#FFF6EA",
+   "motif": "sweep",
+   "kstyle": "jewel",
+   "shape": "std",
+   "finish": "sparkle",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Speed",
+     "v": 0.202
+    },
+    {
+     "label": "Depth",
+     "v": 0.808
+    },
+    {
+     "label": "Regen",
+     "v": 0.606
+    },
+    {
+     "label": "Level",
+     "v": 0.606
+    },
+    {
+     "label": "Wave",
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "name": "Triggered Phaser",
+   "wire": "mod.TRIGPHAS",
+   "sub": "Phaser",
+   "tag": "PHASER",
+   "c1": "#FB9756",
+   "c2": "#B84800",
+   "ink": "#14161A",
+   "motif": "sweep",
+   "kstyle": "jewel",
+   "shape": "std",
+   "finish": "sparkle",
+   "stripe": "#14161A",
+   "knobs": [
+    {
+     "label": "Speed",
+     "v": 0.202
+    },
+    {
+     "label": "Sens",
+     "v": 0.707
+    },
+    {
+     "label": "LFO St",
+     "v": 0.606
+    },
+    {
+     "label": "Level",
+     "v": 0.606
+    }
+   ]
+  },
+  {
+   "name": "MX Phaser",
+   "wire": "mod.MX PHASR",
+   "sub": "Phaser",
+   "tag": "PHASER",
+   "c1": "#FBBD74",
+   "c2": "#D67300",
+   "ink": "#14161A",
+   "motif": "sweep",
+   "kstyle": "jewel",
+   "shape": "std",
+   "finish": "hammer",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Speed",
+     "v": 0.303
+    },
+    {
+     "label": "Intens",
+     "v": 0.667
+    }
+   ]
+  },
+  {
+   "name": "Stone Phase",
+   "wire": "mod.EH PHASR",
+   "sub": "Phaser",
+   "tag": "PHASER",
+   "c1": "#FABD38",
+   "c2": "#996900",
+   "ink": "#14161A",
+   "motif": "sweep",
+   "kstyle": "jewel",
+   "shape": "std",
+   "finish": "matte",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Color",
+     "v": 1
+    },
+    {
+     "label": "Rate",
+     "v": 0.253
+    }
+   ]
+  },
+  {
+   "name": "Vibrato",
+   "wire": "mod.VIBRATO",
+   "sub": "Vibrato/Rotary",
+   "tag": "VIBE",
+   "c1": "#26D959",
+   "c2": "#0D5922",
+   "ink": "#14161A",
+   "motif": "waves",
+   "kstyle": "chicken",
+   "shape": "std",
+   "finish": "gloss",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Speed",
+     "v": 0.556
+    },
+    {
+     "label": "Depth",
+     "v": 1
+    }
+   ]
+  },
+  {
+   "name": "Rotator",
+   "wire": "mod.ROTARY",
+   "sub": "Vibrato/Rotary",
+   "tag": "VIBE",
+   "c1": "#40DD83",
+   "c2": "#11743B",
+   "ink": "#14161A",
+   "motif": "waves",
+   "kstyle": "chicken",
+   "shape": "std",
+   "finish": "sparkle",
+   "stripe": "#14161A",
+   "knobs": [
+    {
+     "label": "Speed",
+     "v": 0.455
+    },
+    {
+     "label": "Intens",
+     "v": 1
+    },
+    {
+     "label": "Doppler",
+     "v": 0.253
+    },
+    {
+     "label": "X-Over",
+     "v": 1
+    }
+   ]
+  },
+  {
+   "name": "Vibro-pan",
+   "wire": "mod.VIBROPAN",
+   "sub": "Vibrato/Rotary",
+   "tag": "VIBE",
+   "c1": "#5AE2A8",
+   "c2": "#148F5A",
+   "ink": "#14161A",
+   "motif": "waves",
+   "kstyle": "chicken",
+   "shape": "std",
+   "finish": "hammer",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Speed",
+     "v": 0.505
+    },
+    {
+     "label": "Depth",
+     "v": 1
+    },
+    {
+     "label": "Vib/Pan",
+     "v": 0.253
+    },
+    {
+     "label": "Wave",
+     "v": 0
+    }
+   ]
+  },
+  {
+   "name": "Uno-vibe",
+   "wire": "mod.UNOVIBE",
+   "sub": "Vibrato/Rotary",
+   "tag": "VIBE",
+   "c1": "#2ED47A",
+   "c2": "#0E5E3A",
+   "ink": "#EFFFF5",
+   "motif": "waves",
+   "kstyle": "chicken",
+   "shape": "std",
+   "finish": "hammer",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Volume",
+     "v": 0.808
+    },
+    {
+     "label": "Intens",
+     "v": 1
+    },
+    {
+     "label": "Speed",
+     "v": 0.505
+    },
+    {
+     "label": "Cho/Vib",
+     "v": 0
+    }
+   ]
+  },
+  {
+   "name": "Tremolo",
+   "wire": "mod.TREMOLO",
+   "sub": "Tremolo/Panner",
+   "tag": "TREMOLO",
+   "c1": "#2AC68A",
+   "c2": "#0D4A32",
+   "ink": "#14161A",
+   "motif": "waves",
+   "kstyle": "skirt",
+   "shape": "std",
+   "finish": "gloss",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Speed",
+     "v": 0.455
+    },
+    {
+     "label": "Depth",
+     "v": 0.707
+    },
+    {
+     "label": "Wave",
+     "v": 0
+    }
+   ]
+  },
+  {
+   "name": "Scatter Tremolo",
+   "wire": "mod.SCTRTREM",
+   "sub": "Tremolo/Panner",
+   "tag": "TREMOLO",
+   "c1": "#39D5AA",
+   "c2": "#12644D",
+   "ink": "#14161A",
+   "motif": "waves",
+   "kstyle": "skirt",
+   "shape": "std",
+   "finish": "sparkle",
+   "stripe": "#14161A",
+   "knobs": [
+    {
+     "label": "Speed",
+     "v": 0.556
+    },
+    {
+     "label": "Depth",
+     "v": 1
+    }
+   ]
+  },
+  {
+   "name": "Opto Tremolo",
+   "wire": "mod.OPTOTREM",
+   "sub": "Tremolo/Panner",
+   "tag": "TREMOLO",
+   "c1": "#52DAC4",
+   "c2": "#167E6C",
+   "ink": "#14161A",
+   "motif": "waves",
+   "kstyle": "skirt",
+   "shape": "std",
+   "finish": "hammer",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Speed",
+     "v": 0.354
+    },
+    {
+     "label": "Depth",
+     "v": 1
+    }
+   ]
+  },
+  {
+   "name": "Bias Tremolo",
+   "wire": "mod.BIASTREM",
+   "sub": "Tremolo/Panner",
+   "tag": "TREMOLO",
+   "c1": "#2AC6BD",
+   "c2": "#0D4A46",
+   "ink": "#14161A",
+   "motif": "waves",
+   "kstyle": "skirt",
+   "shape": "std",
+   "finish": "matte",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Speed",
+     "v": 0.505
+    },
+    {
+     "label": "Depth",
+     "v": 0.758
+    }
+   ]
+  },
+  {
+   "name": "Panner",
+   "wire": "mod.PANNER",
+   "sub": "Tremolo/Panner",
+   "tag": "TREMOLO",
+   "c1": "#39CDD5",
+   "c2": "#126064",
+   "ink": "#14161A",
+   "motif": "waves",
+   "kstyle": "skirt",
+   "shape": "std",
+   "finish": "brushed",
+   "stripe": "#14161A",
+   "knobs": [
+    {
+     "label": "Speed",
+     "v": 0.101
+    },
+    {
+     "label": "Depth",
+     "v": 1
+    },
+    {
+     "label": "Wave",
+     "v": 0
+    }
+   ]
+  },
+  {
+   "name": "Envelope Filter",
+   "wire": "mod.ENVFILTR",
+   "sub": "Envelope/Filter",
+   "tag": "FILTER",
+   "c1": "#9E52E0",
+   "c2": "#501386",
+   "ink": "#FFF4E8",
+   "motif": "sweep",
+   "kstyle": "bold",
+   "shape": "std",
+   "finish": "gloss",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Sens",
+     "v": 0.303
+    },
+    {
+     "label": "Range",
+     "v": 0.606
+    }
+   ]
+  },
+  {
+   "name": "DOD 440",
+   "wire": "mod.FX25 ENV",
+   "sub": "Envelope/Filter",
+   "tag": "FILTER",
+   "c1": "#B76CE5",
+   "c2": "#6C17A1",
+   "ink": "#14161A",
+   "motif": "sweep",
+   "kstyle": "bold",
+   "shape": "std",
+   "finish": "sparkle",
+   "stripe": "#14161A",
+   "knobs": [
+    {
+     "label": "Blend",
+     "v": 0.505
+    },
+    {
+     "label": "Sens",
+     "v": 0.505
+    },
+    {
+     "label": "Range",
+     "v": 0.505
+    }
+   ]
+  },
+  {
+   "name": "Auto Ya",
+   "wire": "mod.AUTO YA",
+   "sub": "Envelope/Filter",
+   "tag": "FILTER",
+   "c1": "#CC86EA",
+   "c2": "#8C1BBB",
+   "ink": "#14161A",
+   "motif": "sweep",
+   "kstyle": "bold",
+   "shape": "std",
+   "finish": "hammer",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Speed",
+     "v": 0.404
+    },
+    {
+     "label": "Intens",
+     "v": 1
+    },
+    {
+     "label": "Range",
+     "v": 0.347
+    }
+   ]
+  },
+  {
+   "name": "Ya Ya",
+   "wire": "mod.YA YA",
+   "sub": "Envelope/Filter",
+   "tag": "FILTER",
+   "c1": "#C352E0",
+   "c2": "#6E1386",
+   "ink": "#14161A",
+   "motif": "sweep",
+   "kstyle": "bold",
+   "shape": "std",
+   "finish": "matte",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Pedal",
+     "v": 0.909
+    },
+    {
+     "label": "Intens",
+     "v": 1
+    },
+    {
+     "label": "Range",
+     "v": 1
+    }
+   ]
+  },
+  {
+   "name": "Synth Talk",
+   "wire": "mod.SYNTHTLK",
+   "sub": "Envelope/Filter",
+   "tag": "FILTER",
+   "c1": "#D66CE5",
+   "c2": "#9017A1",
+   "ink": "#14161A",
+   "motif": "sweep",
+   "kstyle": "bold",
+   "shape": "std",
+   "finish": "brushed",
+   "stripe": "#14161A",
+   "knobs": [
+    {
+     "label": "Attack",
+     "v": 0.303
+    },
+    {
+     "label": "Release",
+     "v": 1
+    },
+    {
+     "label": "Vox",
+     "v": 1
+    },
+    {
+     "label": "Sens",
+     "v": 0.657
+    },
+    {
+     "label": "Balance",
+     "v": 0.328
+    }
+   ]
+  },
+  {
+   "name": "Step Filter",
+   "wire": "mod.STEPFLTR",
+   "sub": "Envelope/Filter",
+   "tag": "FILTER",
+   "c1": "#E686EA",
+   "c2": "#B61BBB",
+   "ink": "#14161A",
+   "motif": "sweep",
+   "kstyle": "bold",
+   "shape": "std",
+   "finish": "gloss",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Speed",
+     "v": 0.717
+    },
+    {
+     "label": "Intens",
+     "v": 1
+    }
+   ]
+  },
+  {
+   "name": "Whammy",
+   "wire": "mod.WHAMMY",
+   "sub": "Pitch",
+   "tag": "PITCH",
+   "c1": "#FF4FA3",
+   "c2": "#8E1457",
+   "ink": "#FFF0F7",
+   "motif": "sweep",
+   "kstyle": "bold",
+   "shape": "std",
+   "finish": "sparkle",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Position",
+     "v": 1
+    },
+    {
+     "label": "Amount",
+     "v": 0
+    },
+    {
+     "label": "Mix",
+     "v": 1
+    }
+   ]
+  },
+  {
+   "name": "Pitch",
+   "wire": "mod.PITCH",
+   "sub": "Pitch",
+   "tag": "PITCH",
+   "c1": "#F368BC",
+   "c2": "#B80A74",
+   "ink": "#14161A",
+   "motif": "sweep",
+   "kstyle": "bold",
+   "shape": "std",
+   "finish": "sparkle",
+   "stripe": "#14161A",
+   "knobs": [
+    {
+     "label": "Shift",
+     "v": 0.646
+    },
+    {
+     "label": "Mix",
+     "v": 0.404
+    }
+   ]
+  },
+  {
+   "name": "Detune",
+   "wire": "mod.DETUNE",
+   "sub": "Pitch",
+   "tag": "PITCH",
+   "c1": "#F584BD",
+   "c2": "#D50B70",
+   "ink": "#14161A",
+   "motif": "sweep",
+   "kstyle": "bold",
+   "shape": "std",
+   "finish": "hammer",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Shift",
+     "v": 0.25
+    },
+    {
+     "label": "Level",
+     "v": 1
+    }
+   ]
+  },
+  {
+   "name": "Harmony",
+   "wire": "mod.HARMONY",
+   "sub": "Pitch",
+   "tag": "PITCH",
+   "c1": "#F04C8C",
+   "c2": "#9B0842",
+   "ink": "#14161A",
+   "motif": "sweep",
+   "kstyle": "bold",
+   "shape": "std",
+   "finish": "matte",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Amount",
+     "v": 0.615
+    },
+    {
+     "label": "Key",
+     "v": 0.455
+    },
+    {
+     "label": "Scale",
+     "v": 0
+    },
+    {
+     "label": "Level",
+     "v": 0.404
+    }
+   ]
+  },
+  {
+   "name": "Octaver",
+   "wire": "mod.OCTAVER",
+   "sub": "Pitch",
+   "tag": "PITCH",
+   "c1": "#F3688F",
+   "c2": "#B80A3B",
+   "ink": "#14161A",
+   "motif": "sweep",
+   "kstyle": "bold",
+   "shape": "std",
+   "finish": "brushed",
+   "stripe": "#14161A",
+   "knobs": [
+    {
+     "label": "Oct 1",
+     "v": 0.707
+    },
+    {
+     "label": "Oct 2",
+     "v": 0
+    },
+    {
+     "label": "Dry",
+     "v": 1
+    }
+   ]
+  },
+  {
+   "name": "Analog Delay",
+   "wire": "dly.ANALOG",
+   "sub": null,
+   "tag": "DELAY",
+   "c1": "#7898BE",
+   "c2": "#2E4561",
+   "ink": "#FFF4E8",
+   "motif": "repeats",
+   "kstyle": "jewel",
+   "shape": "std",
+   "finish": "hammer",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Time",
+     "v": 0.068
+    },
+    {
+     "label": "Repeats",
+     "v": 0.25
+    },
+    {
+     "label": "Dly Lvl",
+     "v": 0.354
+    },
+    {
+     "label": "Tap Div",
+     "v": 0.75
+    }
+   ]
+  },
+  {
+   "name": "DM Delay",
+   "wire": "dly.DM DELAY",
+   "sub": null,
+   "tag": "DELAY",
+   "c1": "#8AADC7",
+   "c2": "#376281",
+   "ink": "#14161A",
+   "motif": "repeats",
+   "kstyle": "jewel",
+   "shape": "std",
+   "finish": "sparkle",
+   "stripe": "#14161A",
+   "knobs": [
+    {
+     "label": "Repeats",
+     "v": 0.965
+    },
+    {
+     "label": "Intens",
+     "v": 1
+    },
+    {
+     "label": "Echo",
+     "v": 0.606
+    }
+   ]
+  },
+  {
+   "name": "Digital Delay",
+   "wire": "dly.DIGITAL",
+   "sub": null,
+   "tag": "DELAY",
+   "c1": "#9FBAD1",
+   "c2": "#406F96",
+   "ink": "#14161A",
+   "motif": "repeats",
+   "kstyle": "jewel",
+   "shape": "wide",
+   "finish": "hammer",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Time",
+     "v": 0.1
+    },
+    {
+     "label": "Repeats",
+     "v": 0.25
+    },
+    {
+     "label": "Dly Lvl",
+     "v": 0.253
+    },
+    {
+     "label": "Duck Lvl",
+     "v": 0
+    },
+    {
+     "label": "Duck Thr",
+     "v": 0.404
+    },
+    {
+     "label": "Tap Div",
+     "v": 0.75
+    }
+   ]
+  },
+  {
+   "name": "Modulated Delay",
+   "wire": "dly.MODULATE",
+   "sub": null,
+   "tag": "DELAY",
+   "c1": "#7599BD",
+   "c2": "#2E4D6B",
+   "ink": "#14161A",
+   "motif": "repeats",
+   "kstyle": "jewel",
+   "shape": "std",
+   "finish": "matte",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Time",
+     "v": 0.08
+    },
+    {
+     "label": "Repeats",
+     "v": 0.3
+    },
+    {
+     "label": "Depth",
+     "v": 0.404
+    },
+    {
+     "label": "Dly Lvl",
+     "v": 0.303
+    },
+    {
+     "label": "Tap Div",
+     "v": 0.75
+    }
+   ]
+  },
+  {
+   "name": "Ping Pong Delay",
+   "wire": "dly.PINGPONG",
+   "sub": null,
+   "tag": "DELAY",
+   "c1": "#8AA6C7",
+   "c2": "#375981",
+   "ink": "#14161A",
+   "motif": "repeats",
+   "kstyle": "jewel",
+   "shape": "wide",
+   "finish": "brushed",
+   "stripe": "#14161A",
+   "knobs": [
+    {
+     "label": "Time",
+     "v": 0.15
+    },
+    {
+     "label": "Repeats",
+     "v": 0.2
+    },
+    {
+     "label": "Dly Lvl",
+     "v": 0.354
+    },
+    {
+     "label": "Duck Lvl",
+     "v": 0
+    },
+    {
+     "label": "Tap Div",
+     "v": 0.75
+    },
+    {
+     "label": "Duck Thr",
+     "v": 0.404
+    }
+   ]
+  },
+  {
+   "name": "Tape Delay",
+   "wire": "dly.TAPE",
+   "sub": null,
+   "tag": "DELAY",
+   "c1": "#7898BE",
+   "c2": "#2E4561",
+   "ink": "#FFF4E8",
+   "motif": "repeats",
+   "kstyle": "jewel",
+   "shape": "wide",
+   "finish": "brushed",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Time",
+     "v": 0.06
+    },
+    {
+     "label": "Repeats",
+     "v": 0.3
+    },
+    {
+     "label": "Wow",
+     "v": 0.01
+    },
+    {
+     "label": "Dly Lvl",
+     "v": 0.354
+    },
+    {
+     "label": "Flutter",
+     "v": 0.01
+    },
+    {
+     "label": "Tap Div",
+     "v": 0.75
+    }
+   ]
+  },
+  {
+   "name": "Echo Flex",
+   "wire": "dly.ECHOPLEX",
+   "sub": null,
+   "tag": "DELAY",
+   "c1": "#7591BD",
+   "c2": "#2E466B",
+   "ink": "#14161A",
+   "motif": "repeats",
+   "kstyle": "jewel",
+   "shape": "std",
+   "finish": "sparkle",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Time",
+     "v": 0.487
+    },
+    {
+     "label": "Repeats",
+     "v": 0.2
+    },
+    {
+     "label": "Volume",
+     "v": 0.354
+    },
+    {
+     "label": "Tap Div",
+     "v": 0.75
+    }
+   ]
+  },
+  {
+   "name": "Lo Fi Delay",
+   "wire": "dly.LO FI",
+   "sub": null,
+   "tag": "DELAY",
+   "c1": "#8A9FC7",
+   "c2": "#375181",
+   "ink": "#14161A",
+   "motif": "repeats",
+   "kstyle": "jewel",
+   "shape": "std",
+   "finish": "hammer",
+   "stripe": "#14161A",
+   "knobs": [
+    {
+     "label": "Time",
+     "v": 0.08
+    },
+    {
+     "label": "Repeats",
+     "v": 0.35
+    },
+    {
+     "label": "Dly Lvl",
+     "v": 0.354
+    },
+    {
+     "label": "Tap Div",
+     "v": 0.75
+    }
+   ]
+  },
+  {
+   "name": "2-Tap Delay",
+   "wire": "dly.2 TAP",
+   "sub": null,
+   "tag": "DELAY",
+   "c1": "#9FAED1",
+   "c2": "#405B96",
+   "ink": "#14161A",
+   "motif": "repeats",
+   "kstyle": "jewel",
+   "shape": "std",
+   "finish": "matte",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Time",
+     "v": 0.2
+    },
+    {
+     "label": "Repeats",
+     "v": 0.3
+    },
+    {
+     "label": "Ratio",
+     "v": 0.378
+    },
+    {
+     "label": "Dly Lvl",
+     "v": 0.354
+    },
+    {
+     "label": "Tap Div",
+     "v": 0.75
+    }
+   ]
+  },
+  {
+   "name": "Spring Reverb",
+   "wire": "rvb.TWNSPRNG",
+   "sub": null,
+   "tag": "REVERB",
+   "c1": "#D3F0FF",
+   "c2": "#7FB6D6",
+   "ink": "#0F2D45",
+   "motif": "halo",
+   "kstyle": "chrome",
+   "shape": "std",
+   "finish": "gloss",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Reverb",
+     "v": 0.333
+    }
+   ]
+  },
+  {
+   "name": "Lexicon Ambience",
+   "wire": "rvb.LEXAMBNC",
+   "sub": null,
+   "tag": "REVERB",
+   "c1": "#9DDFF1",
+   "c2": "#47C8EB",
+   "ink": "#14161A",
+   "motif": "halo",
+   "kstyle": "chrome",
+   "shape": "std",
+   "finish": "sparkle",
+   "stripe": "#14161A",
+   "knobs": [
+    {
+     "label": "Pre-dly",
+     "v": 0
+    },
+    {
+     "label": "Decay",
+     "v": 0.303
+    },
+    {
+     "label": "Live",
+     "v": 0.404
+    },
+    {
+     "label": "Rvb Lvl",
+     "v": 0.404
+    }
+   ]
+  },
+  {
+   "name": "Lexicon Studio",
+   "wire": "rvb.LEXSTUDO",
+   "sub": null,
+   "tag": "REVERB",
+   "c1": "#D3F0FF",
+   "c2": "#7FB6D6",
+   "ink": "#0F2D45",
+   "motif": "halo",
+   "kstyle": "chrome",
+   "shape": "std",
+   "finish": "hammer",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Pre-dly",
+     "v": 0.067
+    },
+    {
+     "label": "Decay",
+     "v": 0.606
+    },
+    {
+     "label": "Live",
+     "v": 0.758
+    },
+    {
+     "label": "Rvb Lvl",
+     "v": 0.354
+    }
+   ]
+  },
+  {
+   "name": "Lexicon Room",
+   "wire": "rvb.LEX ROOM",
+   "sub": null,
+   "tag": "REVERB",
+   "c1": "#9DD5F1",
+   "c2": "#2CAAE8",
+   "ink": "#14161A",
+   "motif": "halo",
+   "kstyle": "chrome",
+   "shape": "std",
+   "finish": "matte",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Pre-dly",
+     "v": 0.067
+    },
+    {
+     "label": "Decay",
+     "v": 0.758
+    },
+    {
+     "label": "Live",
+     "v": 0.808
+    },
+    {
+     "label": "Rvb Lvl",
+     "v": 0.303
+    }
+   ]
+  },
+  {
+   "name": "Lexicon Hall",
+   "wire": "rvb.LEX HALL",
+   "sub": null,
+   "tag": "REVERB",
+   "c1": "#9DD0F1",
+   "c2": "#47ABEB",
+   "ink": "#14161A",
+   "motif": "halo",
+   "kstyle": "chrome",
+   "shape": "std",
+   "finish": "brushed",
+   "stripe": "#14161A",
+   "knobs": [
+    {
+     "label": "Pre-dly",
+     "v": 0.333
+    },
+    {
+     "label": "Decay",
+     "v": 0.404
+    },
+    {
+     "label": "Live",
+     "v": 0.404
+    },
+    {
+     "label": "Rvb Lvl",
+     "v": 0.354
+    }
+   ]
+  },
+  {
+   "name": "Vintage Plate",
+   "wire": "rvb.EMTPLATE",
+   "sub": null,
+   "tag": "REVERB",
+   "c1": "#9DCBF1",
+   "c2": "#63AFEE",
+   "ink": "#14161A",
+   "motif": "halo",
+   "kstyle": "chrome",
+   "shape": "std",
+   "finish": "gloss",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Pre-dly",
+     "v": 0
+    },
+    {
+     "label": "Decay",
+     "v": 0.505
+    },
+    {
+     "label": "Live",
+     "v": 0.808
+    },
+    {
+     "label": "Rvb Lvl",
+     "v": 0.303
+    }
+   ]
+  },
+  {
+   "name": "Volume",
+   "wire": "vol.VOLUME",
+   "sub": null,
+   "tag": "VOL",
+   "c1": "#383B44",
+   "c2": "#121317",
+   "ink": "#E9EBF0",
+   "motif": "none",
+   "kstyle": "jewel",
+   "shape": "treadle",
+   "finish": "matte",
+   "stripe": "",
+   "knobs": [
+    {
+     "label": "Volume",
+     "v": 1
+    }
+   ]
+  }
+ ]
+}

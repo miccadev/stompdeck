@@ -1,0 +1,90 @@
+{
+ "name": "Unit Sync Fixture",
+ "PRS LEVL": 80,
+ "FACTMODIFY": 0,
+ "fxc": {
+  "0": {
+   "ENABLE": 0,
+   "fx": {
+    "name": "wah.CRY WAH",
+    "WAH LEVL": 6,
+    "PEDAL": 0
+   }
+  },
+  "1": {
+   "ENABLE": 1,
+   "fx": {
+    "name": "cmpr.CS COMP",
+    "LEVEL": 70,
+    "SUSTAIN": 35,
+    "ATTACK": 0
+   }
+  },
+  "2": {
+   "ENABLE": 0,
+   "fx": {
+    "name": "dist.SCREAMER",
+    "DRIVE": 50,
+    "LEVEL": 65,
+    "TONE": 70
+   }
+  },
+  "3": {
+   "name": "eq.EQ",
+   "ENABLE": 1,
+   "LOW LEVL": 12,
+   "LOW FREQ": 9,
+   "LOW BW": 1,
+   "MID LEVL": 12,
+   "MID FREQ": 28,
+   "MID BW": 1,
+   "HIGHLEVL": 12,
+   "HIGHFREQ": 12,
+   "HIGH BW": 1
+  },
+  "4": {
+   "ENABLE": 1,
+   "fx": {
+    "name": "rvb.LEX HALL",
+    "PREDELAY": 5,
+    "DECAY": 40,
+    "LIVENESS": 40,
+    "RVB LEVL": 35
+   }
+  },
+  "5": {
+   "ENABLE": 1,
+   "fx": {
+    "name": "amp.DIG MOSH",
+    "GAIN": 70,
+    "LEVEL": 70,
+    "CABINET": 16
+   }
+  },
+  "6": {
+   "name": "vol.VOLUME",
+   "VOLUME": 90
+  }
+ },
+ "ctrls": {
+  "treadle": {
+   "LNK": "../../fxc/6/VOLUME",
+   "MIN": 0,
+   "MAX": 99
+  },
+  "altTreadle": {
+   "LNK": "../../fxc/0/PEDAL",
+   "MIN": 0,
+   "MAX": 99
+  },
+  "lfo1": {},
+  "ctrlVSw": {
+   "LNK": "../../fxc/0/ENABLE"
+  },
+  "ctrlA": {},
+  "ctrlB": {},
+  "ctrlC": {
+   "LNK": "../../fxc/4/ENABLE"
+  }
+ }
+}

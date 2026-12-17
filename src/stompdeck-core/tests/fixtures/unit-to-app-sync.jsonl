@@ -1,0 +1,190 @@
+{"t":23.43,"op":"np","path":"preset/fxc/4/ENABLE","value":0}
+{"t":25.73,"op":"np","path":"preset/fxc/4/ENABLE","value":1}
+{"t":27.38,"op":"np","path":"preset/fxc/4/fx/name","value":"rvb.EMTPLATE"}
+{"t":29.23,"op":"np","path":"preset/fxc/4/fx/name","value":"rvb.LEXSTUDO"}
+{"t":29.3,"op":"np","path":"preset/fxc/4/fx/name","value":"rvb.TWNSPRNG"}
+{"t":30.91,"op":"np","path":"preset/fxc/4/fx/name","value":"rvb.LEXAMBNC"}
+{"t":30.98,"op":"np","path":"preset/fxc/4/fx/name","value":"rvb.LEX HALL"}
+{"t":31.2,"op":"np","path":"preset/fxc/4/fx/RVB LEVL","value":36}
+{"t":31.34,"op":"np","path":"preset/fxc/4/fx/RVB LEVL","value":37}
+{"t":31.41,"op":"np","path":"preset/fxc/4/fx/RVB LEVL","value":38}
+{"t":31.62,"op":"np","path":"preset/fxc/4/fx/RVB LEVL","value":39}
+{"t":31.77,"op":"np","path":"preset/fxc/4/fx/RVB LEVL","value":38}
+{"t":31.91,"op":"np","path":"preset/fxc/4/fx/RVB LEVL","value":37}
+{"t":32.03,"op":"np","path":"preset/fxc/4/fx/RVB LEVL","value":36}
+{"t":34.04,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":6}
+{"t":34.42,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":7}
+{"t":34.56,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":8}
+{"t":34.85,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":9}
+{"t":35.38,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":8}
+{"t":35.61,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":7}
+{"t":35.77,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":6}
+{"t":36.05,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":5}
+{"t":36.18,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":4}
+{"t":36.44,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":3}
+{"t":36.55,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":2}
+{"t":36.8,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":1}
+{"t":36.95,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":0}
+{"t":37.45,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":1}
+{"t":37.51,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":2}
+{"t":37.66,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":3}
+{"t":37.72,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":4}
+{"t":37.94,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":5}
+{"t":38.03,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":6}
+{"t":38.24,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":6}
+{"t":38.31,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":7}
+{"t":38.45,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":8}
+{"t":38.53,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":9}
+{"t":38.76,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":10}
+{"t":38.95,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":9}
+{"t":39.13,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":8}
+{"t":39.17,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":7}
+{"t":39.31,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":6}
+{"t":39.37,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":5}
+{"t":39.46,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":4}
+{"t":39.53,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":3}
+{"t":39.71,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":2}
+{"t":39.77,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":1}
+{"t":40.5,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":2}
+{"t":40.55,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":3}
+{"t":40.71,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":4}
+{"t":40.83,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":5}
+{"t":41.04,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":5}
+{"t":41.16,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":6}
+{"t":41.44,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":7}
+{"t":41.55,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":8}
+{"t":41.76,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":9}
+{"t":42.02,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":8}
+{"t":42.17,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":7}
+{"t":42.22,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":6}
+{"t":42.35,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":5}
+{"t":42.42,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":4}
+{"t":42.58,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":3}
+{"t":42.63,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":2}
+{"t":42.94,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":3}
+{"t":42.97,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":4}
+{"t":43.24,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":5}
+{"t":43.34,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":6}
+{"t":43.56,"op":"np","path":"preset/fxc/4/fx/PREDELAY","value":7}
+{"t":62.02,"op":"np","path":"preset/fxc/5/ENABLE","value":0}
+{"t":64.02,"op":"np","path":"preset/fxc/5/ENABLE","value":1}
+{"t":66.47,"op":"np","path":"preset/fxc/5/fx/CABINET","value":25}
+{"t":66.54,"op":"np","path":"preset/fxc/5/fx/CABINET","value":23}
+{"t":68.06,"op":"np","path":"preset/fxc/5/fx/CABINET","value":22}
+{"t":68.13,"op":"np","path":"preset/fxc/5/fx/CABINET","value":16}
+{"t":72.03,"op":"np","path":"preset/fxc/5/fx/name","value":"amp.JUMBO AC"}
+{"t":72.1,"op":"np","path":"preset/fxc/5/fx/name","value":"amp.A DIRECT"}
+{"t":97.25,"op":"np","path":"preset/fxc/5/fx/name","value":"amp.JUMBO AC"}
+{"t":97.31,"op":"np","path":"preset/fxc/5/fx/name","value":"amp.DIG MOSH"}
+{"t":98.11,"op":"np","path":"preset/fxc/5/fx/name","value":"amp.DREAD AC"}
+{"t":99.71,"op":"np","path":"preset/fxc/5/fx/name","value":"amp.A DIRECT"}
+{"t":106.0,"op":"np","path":"preset/fxc/5/fx/name","value":"amp.JUMBO AC"}
+{"t":106.07,"op":"np","path":"preset/fxc/5/fx/name","value":"amp.DIG FUZZ"}
+{"t":118.13,"op":"np","path":"preset/fxc/5/fx/LEVEL","value":69}
+{"t":118.26,"op":"np","path":"preset/fxc/5/fx/LEVEL","value":68}
+{"t":118.36,"op":"np","path":"preset/fxc/5/fx/LEVEL","value":67}
+{"t":118.43,"op":"np","path":"preset/fxc/5/fx/LEVEL","value":66}
+{"t":118.57,"op":"np","path":"preset/fxc/5/fx/LEVEL","value":65}
+{"t":118.63,"op":"np","path":"preset/fxc/5/fx/LEVEL","value":64}
+{"t":118.78,"op":"np","path":"preset/fxc/5/fx/LEVEL","value":63}
+{"t":118.85,"op":"np","path":"preset/fxc/5/fx/LEVEL","value":61}
+{"t":118.98,"op":"np","path":"preset/fxc/5/fx/LEVEL","value":60}
+{"t":124.33,"op":"np","path":"preset/fxc/5/fx/GAIN","value":69}
+{"t":124.4,"op":"np","path":"preset/fxc/5/fx/GAIN","value":67}
+{"t":124.43,"op":"np","path":"preset/fxc/5/fx/GAIN","value":66}
+{"t":124.56,"op":"np","path":"preset/fxc/5/fx/GAIN","value":65}
+{"t":124.63,"op":"np","path":"preset/fxc/5/fx/GAIN","value":64}
+{"t":124.69,"op":"np","path":"preset/fxc/5/fx/GAIN","value":63}
+{"t":124.86,"op":"np","path":"preset/fxc/5/fx/GAIN","value":62}
+{"t":125.01,"op":"np","path":"preset/fxc/5/fx/GAIN","value":61}
+{"t":125.31,"op":"np","path":"preset/fxc/5/fx/GAIN","value":60}
+{"t":125.39,"op":"np","path":"preset/fxc/5/fx/GAIN","value":59}
+{"t":151.27,"op":"cm","path":"preset","value":"banks/user/0"}
+{"t":159.44,"op":"np","path":"preset/fxc/4/ENABLE","value":0}
+{"t":195.82,"op":"np","path":"preset/fxc/4/ENABLE","value":1}
+{"t":198.89,"op":"np","path":"preset/fxc/4/ENABLE","value":0}
+{"t":265.38,"op":"np","path":"system/FSWMODE","value":0}
+{"t":268.94,"op":"cm","path":"preset","value":"banks/user/0"}
+{"t":279.62,"op":"cm","path":"banks/user/1","value":"preset"}
+{"t":283.58,"op":"cm","path":"banks/user/0","value":"preset"}
+{"t":382.09,"op":"cm","path":"banks/user/2","value":"preset"}
+{"t":384.68,"op":"cm","path":"banks/user/3","value":"preset"}
+{"t":385.98,"op":"cm","path":"banks/user/4","value":"preset"}
+{"t":410.68,"op":"cm","path":"preset","value":"banks/user/4"}
+{"t":445.15,"op":"cm","path":"banks/user/3","value":"preset"}
+{"t":445.76,"op":"cm","path":"banks/user/2","value":"preset"}
+{"t":446.85,"op":"cm","path":"banks/user/1","value":"preset"}
+{"t":458.57,"op":"cm","path":"banks/user/0","value":"preset"}
+{"t":460.04,"op":"cm","path":"banks/user/1","value":"preset"}
+{"t":488.34,"op":"np","path":"preset/PRS LEVL","value":76}
+{"t":489.46,"op":"np","path":"preset/PRS LEVL","value":77}
+{"t":489.53,"op":"np","path":"preset/PRS LEVL","value":78}
+{"t":489.63,"op":"np","path":"preset/PRS LEVL","value":79}
+{"t":489.84,"op":"np","path":"preset/PRS LEVL","value":80}
+{"t":489.91,"op":"np","path":"preset/PRS LEVL","value":81}
+{"t":490.09,"op":"np","path":"preset/PRS LEVL","value":82}
+{"t":490.65,"op":"np","path":"preset/PRS LEVL","value":83}
+{"t":490.84,"op":"np","path":"preset/PRS LEVL","value":86}
+{"t":490.87,"op":"np","path":"preset/PRS LEVL","value":88}
+{"t":493.34,"op":"np","path":"system/MASTERVOL","value":97}
+{"t":493.4,"op":"np","path":"system/MASTERVOL","value":96}
+{"t":493.61,"op":"np","path":"system/MASTERVOL","value":95}
+{"t":493.83,"op":"np","path":"system/MASTERVOL","value":94}
+{"t":493.94,"op":"np","path":"system/MASTERVOL","value":93}
+{"t":495.05,"op":"np","path":"system/MASTERVOL","value":90}
+{"t":495.08,"op":"np","path":"system/MASTERVOL","value":87}
+{"t":495.21,"op":"np","path":"system/MASTERVOL","value":86}
+{"t":500.58,"op":"np","path":"preset/fxc/0/ENABLE","value":1}
+{"t":503.84,"op":"np","path":"preset/fxc/0/fx/WAH LEVL","value":7}
+{"t":503.95,"op":"np","path":"preset/fxc/0/fx/WAH LEVL","value":8}
+{"t":504.02,"op":"np","path":"preset/fxc/0/fx/WAH LEVL","value":10}
+{"t":504.06,"op":"np","path":"preset/fxc/0/fx/WAH LEVL","value":11}
+{"t":504.17,"op":"np","path":"preset/fxc/0/fx/WAH LEVL","value":13}
+{"t":504.22,"op":"np","path":"preset/fxc/0/fx/WAH LEVL","value":14}
+{"t":504.32,"op":"np","path":"preset/fxc/0/fx/WAH LEVL","value":16}
+{"t":519.78,"op":"np","path":"preset/fxc/2/ENABLE","value":1}
+{"t":523.0,"op":"np","path":"preset/fxc/2/fx/TONE","value":89}
+{"t":523.1,"op":"np","path":"preset/fxc/2/fx/TONE","value":86}
+{"t":523.15,"op":"np","path":"preset/fxc/2/fx/TONE","value":83}
+{"t":523.21,"op":"np","path":"preset/fxc/2/fx/TONE","value":82}
+{"t":523.27,"op":"np","path":"preset/fxc/2/fx/TONE","value":81}
+{"t":523.39,"op":"np","path":"preset/fxc/2/fx/TONE","value":80}
+{"t":523.86,"op":"np","path":"preset/fxc/2/fx/TONE","value":79}
+{"t":523.97,"op":"np","path":"preset/fxc/2/fx/TONE","value":77}
+{"t":524.06,"op":"np","path":"preset/fxc/2/fx/TONE","value":75}
+{"t":524.12,"op":"np","path":"preset/fxc/2/fx/TONE","value":74}
+{"t":524.59,"op":"np","path":"preset/fxc/2/fx/LEVEL","value":59}
+{"t":524.69,"op":"np","path":"preset/fxc/2/fx/LEVEL","value":37}
+{"t":524.75,"op":"np","path":"preset/fxc/2/fx/LEVEL","value":34}
+{"t":564.2,"op":"np","path":"preset/PRS LEVL","value":89}
+{"t":564.52,"op":"np","path":"preset/PRS LEVL","value":90}
+{"t":564.59,"op":"np","path":"preset/PRS LEVL","value":91}
+{"t":564.76,"op":"np","path":"preset/PRS LEVL","value":92}
+{"t":564.83,"op":"np","path":"preset/PRS LEVL","value":93}
+{"t":565.06,"op":"np","path":"preset/PRS LEVL","value":92}
+{"t":565.17,"op":"np","path":"preset/PRS LEVL","value":90}
+{"t":565.22,"op":"np","path":"preset/PRS LEVL","value":89}
+{"t":565.33,"op":"np","path":"preset/PRS LEVL","value":87}
+{"t":565.4,"op":"np","path":"preset/PRS LEVL","value":86}
+{"t":565.56,"op":"np","path":"preset/PRS LEVL","value":84}
+{"t":565.69,"op":"np","path":"preset/PRS LEVL","value":83}
+{"t":566.04,"op":"np","path":"preset/PRS LEVL","value":84}
+{"t":566.11,"op":"np","path":"preset/PRS LEVL","value":86}
+{"t":566.19,"op":"np","path":"preset/PRS LEVL","value":87}
+{"t":566.43,"op":"np","path":"preset/PRS LEVL","value":89}
+{"t":568.47,"op":"np","path":"system/MASTERVOL","value":88}
+{"t":568.53,"op":"np","path":"system/MASTERVOL","value":90}
+{"t":568.58,"op":"np","path":"system/MASTERVOL","value":91}
+{"t":568.71,"op":"np","path":"system/MASTERVOL","value":89}
+{"t":568.79,"op":"np","path":"system/MASTERVOL","value":90}
+{"t":568.92,"op":"np","path":"system/MASTERVOL","value":88}
+{"t":569.0,"op":"np","path":"system/MASTERVOL","value":87}
+{"t":569.07,"op":"np","path":"system/MASTERVOL","value":86}
+{"t":569.15,"op":"np","path":"system/MASTERVOL","value":85}
+{"t":569.49,"op":"np","path":"system/MASTERVOL","value":88}
+{"t":569.62,"op":"np","path":"system/MASTERVOL","value":97}
+{"t":569.65,"op":"np","path":"system/MASTERVOL","value":99}
+{"t":586.67,"op":"cm","path":"banks/user/0","value":"preset"}
+{"t":587.1,"op":"cm","path":"banks/factory/98","value":"preset"}
+{"t":587.95,"op":"cm","path":"banks/user/0","value":"preset"}
+{"t":588.34,"op":"cm","path":"banks/user/1","value":"preset"}

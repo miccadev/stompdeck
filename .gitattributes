@@ -1,0 +1,14 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Stompdeck Editor — git attributes
+# Copyright (C) 2026 Micca Dev
+#
+# Text files keep LF line endings in every checkout, even on Windows with core.autocrlf. Some are
+# compiled into the program with include_str!, and the tests compare their exact text.
+#
+# This program is free software: you can redistribute it and/or modify it under the terms of
+# the GNU General Public License, version 3 or (at your option) any later version.
+# See the LICENSE file for details.
+
+* text=auto eol=lf
+*.ttf binary
+*.png binary

@@ -1,0 +1,367 @@
+{
+ "models": [
+  {
+   "name": "57 Champion",
+   "wire": "amp.57 CHAMP",
+   "era": "tweed"
+  },
+  {
+   "name": "57 D-Luxe",
+   "wire": "amp.57DELUXE",
+   "era": "tweed"
+  },
+  {
+   "name": "59 Bass Man",
+   "wire": "amp.59BASSMN",
+   "era": "tweed"
+  },
+  {
+   "name": "62 Bass Man",
+   "wire": "amp.62BASSMN",
+   "era": "black",
+   "plate": "linear-gradient(180deg,#5A3A28,#2E1D13)",
+   "ink": "#F3E5C4"
+  },
+  {
+   "name": "65 FRATERNAL",
+   "wire": "amp.65 TWIN",
+   "era": "black",
+   "plate": "linear-gradient(180deg,#17181C,#08090B)",
+   "ink": "#F2F3F5"
+  },
+  {
+   "name": "65 D-Luxe Reverb",
+   "wire": "amp.65DLUXRV",
+   "era": "black"
+  },
+  {
+   "name": "45 JTM",
+   "wire": "amp.45 JTM",
+   "era": "plexi"
+  },
+  {
+   "name": "68 Plexi",
+   "wire": "amp.68 PLEXI",
+   "era": "plexi"
+  },
+  {
+   "name": "Jump Panel",
+   "wire": "amp.JUMPPANL",
+   "era": "plexi",
+   "plate": "linear-gradient(180deg,rgba(255,226,170,.95),rgba(214,150,60,.95))",
+   "ink": "#24170A"
+  },
+  {
+   "name": "Master Volume",
+   "wire": "amp.MASTRVOL",
+   "era": "black",
+   "pipe": "#D8B25A",
+   "plate": "linear-gradient(180deg,#E3C16E,#A8822E)",
+   "ink": "#1E1606"
+  },
+  {
+   "name": "800 JCM",
+   "wire": "amp.800 JCM",
+   "era": "black",
+   "pipe": "#D8B25A",
+   "plate": "linear-gradient(180deg,#E3C16E,#A8822E)",
+   "ink": "#1E1606"
+  },
+  {
+   "name": "900 JCM",
+   "wire": "amp.900 JCM",
+   "era": "black",
+   "pipe": "#C9CCD2",
+   "plate": "linear-gradient(180deg,#D4D8DE,#8C939C)",
+   "ink": "#14161A"
+  },
+  {
+   "name": "2000 JCM",
+   "wire": "amp.2000 JCM",
+   "era": "black",
+   "pipe": "#C9CCD2",
+   "plate": "linear-gradient(180deg,#2A2C31,#0E0F12)",
+   "ink": "#D8B25A"
+  },
+  {
+   "name": "BRITISH 15",
+   "wire": "amp.AC15",
+   "era": "chime",
+   "pipe": "#3a2518",
+   "plate": "linear-gradient(180deg,#2E2A26,#14110E)",
+   "ink": "#F3E5C4"
+  },
+  {
+   "name": "BRITISH 30",
+   "wire": "amp.AC30 TB",
+   "era": "chime"
+  },
+  {
+   "name": "Hi Wattage",
+   "wire": "amp.HIWATTAG",
+   "era": "black",
+   "pipe": "#F2F3F5",
+   "plate": "linear-gradient(180deg,#F2F3F5,#B8BDC4)",
+   "ink": "#111214"
+  },
+  {
+   "name": "Mark IIC",
+   "wire": "amp.MARK IIC",
+   "era": "black",
+   "pipe": "#8A5A2B",
+   "plate": "linear-gradient(180deg,#3A2A1E,#1A120C)",
+   "ink": "#E9D3B0"
+  },
+  {
+   "name": "Mark 4",
+   "wire": "amp.MARK IV",
+   "era": "black",
+   "pipe": "#8A5A2B",
+   "plate": "linear-gradient(180deg,#232528,#0D0E10)",
+   "ink": "#E9D3B0"
+  },
+  {
+   "name": "Duo Rectified",
+   "wire": "amp.DUALRECT",
+   "era": "modern",
+   "plate": "linear-gradient(180deg,#2B2E35,#101114)",
+   "ink": "#E6E9EE"
+  },
+  {
+   "name": "Tri Rectified",
+   "wire": "amp.TRIPRECT",
+   "era": "modern"
+  },
+  {
+   "name": "Caliber 22",
+   "wire": "amp.22CALIBR",
+   "era": "black",
+   "pipe": "#8A5A2B",
+   "plate": "linear-gradient(180deg,#4A3524,#24180F)",
+   "ink": "#F3E5C4"
+  },
+  {
+   "name": "Heritage",
+   "wire": "amp.99LEGACY",
+   "era": "modern",
+   "plate": "linear-gradient(180deg,#3A0E12,#16050A)",
+   "ink": "#F2D8DB"
+  },
+  {
+   "name": "Matched 30",
+   "wire": "amp.MATCHC30",
+   "era": "chime",
+   "pipe": "#1F3A5A",
+   "plate": "linear-gradient(180deg,#1F3A5A,#0E1C2E)",
+   "ink": "#E6EEF8"
+  },
+  {
+   "name": "Chief",
+   "wire": "amp.CHIEF",
+   "era": "modern",
+   "plate": "linear-gradient(180deg,#1E2A3A,#0A111C)",
+   "ink": "#D8E6F7"
+  },
+  {
+   "name": "Solo 100",
+   "wire": "amp.SLDNO100",
+   "era": "modern"
+  },
+  {
+   "name": "Super Group",
+   "wire": "amp.SUPERGRP",
+   "era": "plexi",
+   "pipe": "#8D939C",
+   "plate": "linear-gradient(180deg,#D4D8DE,#8C939C)",
+   "ink": "#14161A"
+  },
+  {
+   "name": "GA-40",
+   "wire": "amp.GA-40",
+   "era": "tweed",
+   "pipe": "#6B2533",
+   "plate": "linear-gradient(180deg,#6B2533,#41121C)",
+   "ink": "#F3E5C4"
+  },
+  {
+   "name": "Citrus-120",
+   "wire": "amp.OR-120",
+   "era": "solid",
+   "pipe": "#FF8A2B",
+   "plate": "linear-gradient(180deg,#2B2D33,#111216)",
+   "ink": "#FF9A3D"
+  },
+  {
+   "name": "PV 5150",
+   "wire": "amp.PV 5150",
+   "era": "modern",
+   "plate": "linear-gradient(180deg,#191B20,#08090B)",
+   "ink": "#C9CCD2"
+  },
+  {
+   "name": "RG100",
+   "wire": "amp.RG100",
+   "era": "modern",
+   "plate": "linear-gradient(180deg,#2A2A2A,#0B0B0B)",
+   "ink": "#FF8A4C"
+  },
+  {
+   "name": "Jazz 120",
+   "wire": "amp.JAZZ 120",
+   "era": "solid"
+  },
+  {
+   "name": "Solar 100",
+   "wire": "amp.SOLAR100",
+   "era": "solid",
+   "pipe": "#3FD8FF",
+   "plate": "linear-gradient(180deg,#FFD8A8,#D9924A)",
+   "ink": "#2A1605"
+  },
+  {
+   "name": "Solo",
+   "wire": "amp.DIG SOLO",
+   "era": "house",
+   "pipe": "#F46034"
+  },
+  {
+   "name": "Metal",
+   "wire": "amp.DIGMETAL",
+   "era": "house",
+   "pipe": "#F4B134"
+  },
+  {
+   "name": "Bright Combo",
+   "wire": "amp.DIGBRGHT",
+   "era": "house",
+   "pipe": "#E7F434"
+  },
+  {
+   "name": "Chunk",
+   "wire": "amp.DIGCHUNK",
+   "era": "house",
+   "pipe": "#97F434"
+  },
+  {
+   "name": "Clean Tube",
+   "wire": "amp.DIGCLEAN",
+   "era": "black",
+   "plate": "linear-gradient(180deg,#E9ECEF,#A3A9B2)",
+   "ink": "#14161A"
+  },
+  {
+   "name": "High Gain",
+   "wire": "amp.DIG GAIN",
+   "era": "house",
+   "pipe": "#47F434"
+  },
+  {
+   "name": "Blues",
+   "wire": "amp.DIGBLUES",
+   "era": "tweed",
+   "pipe": "#6B2533",
+   "plate": "linear-gradient(180deg,#2E3F5A,#16202F)",
+   "ink": "#E6EEF8"
+  },
+  {
+   "name": "Fuzz",
+   "wire": "amp.DIG FUZZ",
+   "era": "house",
+   "pipe": "#34F471"
+  },
+  {
+   "name": "Spank",
+   "wire": "amp.DIGSPANK",
+   "era": "house",
+   "pipe": "#34F4C1"
+  },
+  {
+   "name": "2101 Clean",
+   "wire": "amp.2101 CLN",
+   "era": "house",
+   "pipe": "#34D7F4"
+  },
+  {
+   "name": "2101 Saturated",
+   "wire": "amp.2101 SAT",
+   "era": "house",
+   "pipe": "#3487F4"
+  },
+  {
+   "name": "Crunch",
+   "wire": "amp.DIGCRNCH",
+   "era": "house",
+   "pipe": "#3437F4"
+  },
+  {
+   "name": "Monster",
+   "wire": "amp.DIGMNSTR",
+   "era": "house",
+   "pipe": "#8134F4"
+  },
+  {
+   "name": "TweedFace",
+   "wire": "amp.DIGTWEED",
+   "era": "tweed",
+   "plate": "linear-gradient(180deg,#E9D9B5,#B9A57A)",
+   "ink": "#2A1E0E"
+  },
+  {
+   "name": "Black Bass",
+   "wire": "amp.DIGBLACK",
+   "era": "black",
+   "pipe": "#8D939C",
+   "plate": "linear-gradient(180deg,#1B2438,#0B111D)",
+   "ink": "#DCE6F5"
+  },
+  {
+   "name": "Stoner Rock",
+   "wire": "amp.DIGSTONR",
+   "era": "house",
+   "pipe": "#D134F4"
+  },
+  {
+   "name": "DarkMetal",
+   "wire": "amp.DIGDKMTL",
+   "era": "house",
+   "pipe": "#F434C7"
+  },
+  {
+   "name": "Transistor",
+   "wire": "amp.DIGTRANS",
+   "era": "solid",
+   "pipe": "#B79BFF",
+   "plate": "linear-gradient(180deg,#C9C2E8,#8E85B8)",
+   "ink": "#17132B"
+  },
+  {
+   "name": "Brown Sound",
+   "wire": "amp.DIGBROWN",
+   "era": "black",
+   "pipe": "#B5763A",
+   "plate": "linear-gradient(180deg,#C07A45,#6E3A17)",
+   "ink": "#FFF1E2"
+  },
+  {
+   "name": "Mosh",
+   "wire": "amp.DIG MOSH",
+   "era": "house",
+   "pipe": "#F43477"
+  },
+  {
+   "name": "Dread Acoustic",
+   "wire": "amp.DREAD AC",
+   "era": "acoustic"
+  },
+  {
+   "name": "Jumbo Acoustic",
+   "wire": "amp.JUMBO AC",
+   "era": "acoustic"
+  },
+  {
+   "name": "Direct",
+   "wire": "amp.A DIRECT",
+   "era": "direct"
+  }
+ ]
+}

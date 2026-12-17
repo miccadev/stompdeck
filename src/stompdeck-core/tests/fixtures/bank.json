@@ -1,0 +1,465 @@
+{
+ "source": "hand-made test fixture (synthetic presets, not read from a unit)",
+ "presets": [
+  {
+   "name": "Fixture Clean",
+   "PRS LEVL": 72,
+   "FACTMODIFY": 0,
+   "fxc": {
+    "0": {
+     "ENABLE": 1,
+     "fx": {
+      "name": "cmpr.DYNOCOMP",
+      "OUTPUT": 80,
+      "SENSTVTY": 40
+     }
+    },
+    "1": {
+     "ENABLE": 0,
+     "fx": {
+      "name": "dist.808",
+      "OVERDRIV": 35,
+      "LEVEL": 70,
+      "TONE": 55
+     }
+    },
+    "2": {
+     "ENABLE": 1,
+     "fx": {
+      "name": "amp.57 CHAMP",
+      "CABINET": 0,
+      "GAIN": 30,
+      "LEVEL": 70,
+      "BASS": 50,
+      "MID": 40,
+      "TREBLE": 60
+     }
+    },
+    "3": {
+     "name": "eq.EQ",
+     "ENABLE": 1,
+     "LOW LEVL": 12,
+     "LOW FREQ": 9,
+     "LOW BW": 1,
+     "MID LEVL": 12,
+     "MID FREQ": 28,
+     "MID BW": 1,
+     "HIGHLEVL": 12,
+     "HIGHFREQ": 12,
+     "HIGH BW": 1
+    },
+    "4": {
+     "ENABLE": 1,
+     "fx": {
+      "name": "mod.TREMOLO",
+      "SPEED": 30,
+      "DEPTH": 55,
+      "WAVEFORM": 1
+     }
+    },
+    "5": {
+     "name": "vol.VOLUME",
+     "VOLUME": 95
+    },
+    "6": {
+     "ENABLE": 1,
+     "fx": {
+      "name": "rvb.TWNSPRNG",
+      "REVERB": 25
+     }
+    }
+   },
+   "ctrls": {
+    "treadle": {
+     "LNK": "../../fxc/5/VOLUME",
+     "MIN": 0,
+     "MAX": 99
+    },
+    "altTreadle": {},
+    "lfo1": {},
+    "ctrlVSw": {},
+    "ctrlA": {
+     "LNK": "../../fxc/1/ENABLE"
+    },
+    "ctrlB": {
+     "LNK": "../../fxc/4/ENABLE"
+    },
+    "ctrlC": {}
+   }
+  },
+  {
+   "name": "Fixture Acoustic",
+   "PRS LEVL": 85,
+   "FACTMODIFY": 0,
+   "fxc": {
+    "0": {
+     "ENABLE": 1,
+     "fx": {
+      "name": "cmpr.CS COMP",
+      "LEVEL": 60,
+      "SUSTAIN": 30,
+      "ATTACK": 10
+     }
+    },
+    "1": {
+     "ENABLE": 1,
+     "fx": {
+      "name": "amp.DREAD AC",
+      "BASS": 40,
+      "MID": 50,
+      "TREBLE": 55,
+      "LEVEL": 75
+     }
+    },
+    "2": {
+     "name": "eq.EQ",
+     "ENABLE": 1,
+     "LOW LEVL": 10,
+     "LOW FREQ": 9,
+     "LOW BW": 1,
+     "MID LEVL": 13,
+     "MID FREQ": 28,
+     "MID BW": 1,
+     "HIGHLEVL": 15,
+     "HIGHFREQ": 12,
+     "HIGH BW": 1
+    },
+    "3": {
+     "ENABLE": 0,
+     "fx": {
+      "name": "mod.CECHORUS",
+      "SPEED": 20,
+      "DEPTH": 45
+     }
+    },
+    "4": {
+     "name": "vol.VOLUME",
+     "VOLUME": 99
+    },
+    "5": {
+     "ENABLE": 1,
+     "fx": {
+      "name": "rvb.LEX ROOM",
+      "PREDELAY": 2,
+      "DECAY": 50,
+      "LIVENESS": 60,
+      "RVB LEVL": 25
+     }
+    }
+   },
+   "ctrls": {
+    "treadle": {
+     "LNK": "../../fxc/4/VOLUME",
+     "MIN": 0,
+     "MAX": 99
+    },
+    "altTreadle": {},
+    "lfo1": {},
+    "ctrlVSw": {},
+    "ctrlA": {},
+    "ctrlB": {},
+    "ctrlC": {
+     "LNK": "../../fxc/5/ENABLE"
+    }
+   }
+  },
+  {
+   "name": "Fixture Lead",
+   "PRS LEVL": 78,
+   "FACTMODIFY": 0,
+   "fxc": {
+    "0": {
+     "ENABLE": 0,
+     "fx": {
+      "name": "wah.CRY WAH",
+      "WAH LEVL": 6,
+      "PEDAL": 0
+     }
+    },
+    "1": {
+     "ENABLE": 1,
+     "fx": {
+      "name": "cmpr.DIGICOMP",
+      "LEVEL": 65,
+      "ATTACK": 5,
+      "TONE": 50,
+      "SUSTAIN": 45
+     }
+    },
+    "2": {
+     "ENABLE": 1,
+     "fx": {
+      "name": "dist.SCREAMER",
+      "DRIVE": 60,
+      "TONE": 55,
+      "LEVEL": 70
+     }
+    },
+    "3": {
+     "ENABLE": 1,
+     "fx": {
+      "name": "amp.AC30 TB",
+      "CABINET": 19,
+      "GAIN": 55,
+      "LEVEL": 72,
+      "BASS": 45,
+      "MID": 50,
+      "TREBLE": 58
+     }
+    },
+    "4": {
+     "name": "eq.EQ",
+     "ENABLE": 0,
+     "LOW LEVL": 12,
+     "LOW FREQ": 9,
+     "LOW BW": 1,
+     "MID LEVL": 12,
+     "MID FREQ": 28,
+     "MID BW": 1,
+     "HIGHLEVL": 12,
+     "HIGHFREQ": 12,
+     "HIGH BW": 1
+    },
+    "5": {
+     "ENABLE": 1,
+     "fx": {
+      "name": "gate.GATE",
+      "THRESHLD": 35,
+      "ATTEN": 90,
+      "ATTACK": 0,
+      "RELEASE": 10
+     }
+    },
+    "6": {
+     "name": "vol.VOLUME",
+     "VOLUME": 99
+    },
+    "7": {
+     "ENABLE": 0,
+     "fx": {
+      "name": "mod.PHASER",
+      "SPEED": 25,
+      "DEPTH": 60,
+      "REGEN": 40,
+      "LEVEL": 60,
+      "WAVEFORM": 0
+     }
+    },
+    "8": {
+     "ENABLE": 1,
+     "fx": {
+      "name": "dly.ANALOG",
+      "TIME": 420,
+      "REPEATS": 30,
+      "DLY LEVL": 30,
+      "TAP DIV": 2
+     }
+    },
+    "9": {
+     "ENABLE": 1,
+     "fx": {
+      "name": "rvb.EMTPLATE",
+      "PREDELAY": 1,
+      "DECAY": 45,
+      "LIVENESS": 70,
+      "RVB LEVL": 28
+     }
+    }
+   },
+   "ctrls": {
+    "treadle": {
+     "LNK": "../../fxc/6/VOLUME",
+     "MIN": 0,
+     "MAX": 99
+    },
+    "altTreadle": {
+     "LNK": "../../fxc/0/fx/PEDAL",
+     "MIN": 0,
+     "MAX": 99
+    },
+    "lfo1": {
+     "LNK": "../../fxc/7/fx/DEPTH",
+     "MIN": 20,
+     "MAX": 80,
+     "SPEED": 40,
+     "WAVEFORM": 1
+    },
+    "ctrlVSw": {
+     "LNK": "../../fxc/0/ENABLE"
+    },
+    "ctrlA": {
+     "LNK": "../../fxc/2/ENABLE"
+    },
+    "ctrlB": {
+     "LNK": "../../fxc/8/ENABLE"
+    },
+    "ctrlC": {
+     "LNK": "../../fxc/9/ENABLE"
+    }
+   }
+  },
+  {
+   "name": "Fixture Direct",
+   "PRS LEVL": 80,
+   "FACTMODIFY": 0,
+   "fxc": {
+    "0": {
+     "name": "vol.VOLUME",
+     "VOLUME": 90
+    },
+    "1": {
+     "ENABLE": 1,
+     "fx": {
+      "name": "gate.GATE",
+      "THRESHLD": 25,
+      "ATTEN": 60,
+      "ATTACK": 0,
+      "RELEASE": 20
+     }
+    },
+    "2": {
+     "ENABLE": 0,
+     "fx": {
+      "name": "cmpr.CS COMP",
+      "LEVEL": 55,
+      "SUSTAIN": 40,
+      "ATTACK": 20
+     }
+    },
+    "3": {
+     "name": "eq.EQ",
+     "ENABLE": 1,
+     "LOW LEVL": 12,
+     "LOW FREQ": 9,
+     "LOW BW": 1,
+     "MID LEVL": 12,
+     "MID FREQ": 28,
+     "MID BW": 1,
+     "HIGHLEVL": 12,
+     "HIGHFREQ": 12,
+     "HIGH BW": 1
+    },
+    "4": {
+     "ENABLE": 1,
+     "fx": {
+      "name": "rvb.LEX HALL",
+      "PREDELAY": 4,
+      "DECAY": 55,
+      "LIVENESS": 45,
+      "RVB LEVL": 30
+     }
+    },
+    "5": {
+     "ENABLE": 1,
+     "fx": {
+      "name": "amp.A DIRECT",
+      "CABINET": 26,
+      "LEVEL": 70
+     }
+    }
+   },
+   "ctrls": {
+    "treadle": {
+     "LNK": "../../fxc/0/VOLUME",
+     "MIN": 0,
+     "MAX": 99
+    },
+    "altTreadle": {},
+    "lfo1": {},
+    "ctrlVSw": {},
+    "ctrlA": {},
+    "ctrlB": {},
+    "ctrlC": {
+     "LNK": "../../fxc/4/ENABLE"
+    }
+   }
+  },
+  {
+   "name": "Fixture Pitch",
+   "PRS LEVL": 70,
+   "FACTMODIFY": 0,
+   "fxc": {
+    "0": {
+     "ENABLE": 1,
+     "fx": {
+      "name": "dist.ZONE",
+      "GAIN": 45,
+      "MID FREQ": 20,
+      "LEVEL": 70,
+      "LOW": 50,
+      "MID": 60,
+      "HIGH": 45
+     }
+    },
+    "1": {
+     "ENABLE": 1,
+     "fx": {
+      "name": "amp.DIGCLEAN",
+      "CABINET": 6,
+      "GAIN": 35,
+      "LEVEL": 75,
+      "BASS": 50,
+      "MID": 50,
+      "TREBLE": 50
+     }
+    },
+    "2": {
+     "ENABLE": 1,
+     "fx": {
+      "name": "mod.HARMONY",
+      "AMOUNT": 8,
+      "KEY": 10,
+      "SCALE": 1,
+      "LEVEL": 45
+     }
+    },
+    "3": {
+     "ENABLE": 1,
+     "fx": {
+      "name": "dly.ECHOPLEX",
+      "TIME": 300,
+      "REPEATS": 25,
+      "VOLUME": 30,
+      "TAP DIV": 3
+     }
+    },
+    "4": {
+     "name": "eq.EQ",
+     "ENABLE": 1,
+     "LOW LEVL": 12,
+     "LOW FREQ": 9,
+     "LOW BW": 1,
+     "MID LEVL": 12,
+     "MID FREQ": 28,
+     "MID BW": 1,
+     "HIGHLEVL": 12,
+     "HIGHFREQ": 12,
+     "HIGH BW": 1
+    },
+    "5": {
+     "name": "vol.VOLUME",
+     "VOLUME": 99
+    }
+   },
+   "ctrls": {
+    "treadle": {
+     "LNK": "../../fxc/5/VOLUME",
+     "MIN": 0,
+     "MAX": 99
+    },
+    "altTreadle": {},
+    "lfo1": {
+     "LNK": "../../fxc/2/fx/LEVEL",
+     "MIN": 10,
+     "MAX": 60,
+     "SPEED": 120,
+     "WAVEFORM": 2
+    },
+    "ctrlVSw": {},
+    "ctrlA": {},
+    "ctrlB": {},
+    "ctrlC": {}
+   }
+  }
+ ]
+}

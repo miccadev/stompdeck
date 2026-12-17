@@ -1,0 +1,3695 @@
+{
+ "cabinets": [
+  {
+   "index": 0,
+   "name": "1x8: Champ"
+  },
+  {
+   "index": 1,
+   "name": "1x12: D-Luxe"
+  },
+  {
+   "index": 2,
+   "name": "1x12: LUXREV"
+  },
+  {
+   "index": 3,
+   "name": "1x12: AC British"
+  },
+  {
+   "index": 4,
+   "name": "1x12: GIB-GA"
+  },
+  {
+   "index": 5,
+   "name": "2x12: Bass Man"
+  },
+  {
+   "index": 6,
+   "name": "2x12: Twin"
+  },
+  {
+   "index": 7,
+   "name": "2x12: AC British"
+  },
+  {
+   "index": 8,
+   "name": "2x12: Jazz"
+  },
+  {
+   "index": 9,
+   "name": "2x15: JBL"
+  },
+  {
+   "index": 10,
+   "name": "4x10: Bass Man"
+  },
+  {
+   "index": 11,
+   "name": "4x12: Classic"
+  },
+  {
+   "index": 12,
+   "name": "4x12: Green"
+  },
+  {
+   "index": 13,
+   "name": "4x12: Fane"
+  },
+  {
+   "index": 14,
+   "name": "4x12: Boutique"
+  },
+  {
+   "index": 15,
+   "name": "4x12: V30"
+  },
+  {
+   "index": 16,
+   "name": "4x12: Recto"
+  },
+  {
+   "index": 17,
+   "name": "4x12: Solo"
+  },
+  {
+   "index": 18,
+   "name": "2x12: Bright"
+  },
+  {
+   "index": 19,
+   "name": "4x12: Metal"
+  },
+  {
+   "index": 20,
+   "name": "4x12: Rock"
+  },
+  {
+   "index": 21,
+   "name": "4x12: Alternative"
+  },
+  {
+   "index": 22,
+   "name": "4x12: Vintage"
+  },
+  {
+   "index": 23,
+   "name": "4x12: Chunk"
+  },
+  {
+   "index": 24,
+   "name": "4x12: Spank"
+  },
+  {
+   "index": 25,
+   "name": "2101 Speaker"
+  },
+  {
+   "index": 26,
+   "name": "Direct"
+  }
+ ],
+ "amps": [
+  {
+   "wire": "amp.57 CHAMP",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 0
+  },
+  {
+   "wire": "amp.57DELUXE",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 1
+  },
+  {
+   "wire": "amp.59BASSMN",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 10
+  },
+  {
+   "wire": "amp.62BASSMN",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 5
+  },
+  {
+   "wire": "amp.65 TWIN",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 6
+  },
+  {
+   "wire": "amp.65DLUXRV",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 2
+  },
+  {
+   "wire": "amp.45 JTM",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 12
+  },
+  {
+   "wire": "amp.68 PLEXI",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 15
+  },
+  {
+   "wire": "amp.JUMPPANL",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 12
+  },
+  {
+   "wire": "amp.MASTRVOL",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 11
+  },
+  {
+   "wire": "amp.800 JCM",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 11
+  },
+  {
+   "wire": "amp.900 JCM",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 15
+  },
+  {
+   "wire": "amp.2000 JCM",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 11
+  },
+  {
+   "wire": "amp.AC15",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 3
+  },
+  {
+   "wire": "amp.AC30 TB",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 7
+  },
+  {
+   "wire": "amp.HIWATTAG",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 13
+  },
+  {
+   "wire": "amp.MARK IIC",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 11
+  },
+  {
+   "wire": "amp.MARK IV",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 16
+  },
+  {
+   "wire": "amp.DUALRECT",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 15
+  },
+  {
+   "wire": "amp.TRIPRECT",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 16
+  },
+  {
+   "wire": "amp.22CALIBR",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 23
+  },
+  {
+   "wire": "amp.99LEGACY",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 15
+  },
+  {
+   "wire": "amp.MATCHC30",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 15
+  },
+  {
+   "wire": "amp.CHIEF",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 22
+  },
+  {
+   "wire": "amp.SLDNO100",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 15
+  },
+  {
+   "wire": "amp.SUPERGRP",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 13
+  },
+  {
+   "wire": "amp.GA-40",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 4
+  },
+  {
+   "wire": "amp.OR-120",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 12
+  },
+  {
+   "wire": "amp.PV 5150",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 11
+  },
+  {
+   "wire": "amp.RG100",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 15
+  },
+  {
+   "wire": "amp.JAZZ 120",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 8
+  },
+  {
+   "wire": "amp.SOLAR100",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 9
+  },
+  {
+   "wire": "amp.DIG SOLO",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 17
+  },
+  {
+   "wire": "amp.DIGMETAL",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 19
+  },
+  {
+   "wire": "amp.DIGBRGHT",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 18
+  },
+  {
+   "wire": "amp.DIGCHUNK",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 23
+  },
+  {
+   "wire": "amp.DIGCLEAN",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 6
+  },
+  {
+   "wire": "amp.DIG GAIN",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 15
+  },
+  {
+   "wire": "amp.DIGBLUES",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 5
+  },
+  {
+   "wire": "amp.DIG FUZZ",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 13
+  },
+  {
+   "wire": "amp.DIGSPANK",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 24
+  },
+  {
+   "wire": "amp.2101 CLN",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 25
+  },
+  {
+   "wire": "amp.2101 SAT",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 25
+  },
+  {
+   "wire": "amp.DIGCRNCH",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 15
+  },
+  {
+   "wire": "amp.DIGMNSTR",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 16
+  },
+  {
+   "wire": "amp.DIGTWEED",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 23
+  },
+  {
+   "wire": "amp.DIGBLACK",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 10
+  },
+  {
+   "wire": "amp.DIGSTONR",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 21
+  },
+  {
+   "wire": "amp.DIGDKMTL",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 16
+  },
+  {
+   "wire": "amp.DIGTRANS",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 0
+  },
+  {
+   "wire": "amp.DIGBROWN",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 11
+  },
+  {
+   "wire": "amp.DIG MOSH",
+   "kind": "electric",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 22
+  },
+  {
+   "wire": "amp.DREAD AC",
+   "kind": "acoustic",
+   "has_cabinet": false,
+   "allowed_cabinets": [],
+   "default_cabinet": null
+  },
+  {
+   "wire": "amp.JUMBO AC",
+   "kind": "acoustic",
+   "has_cabinet": false,
+   "allowed_cabinets": [],
+   "default_cabinet": null
+  },
+  {
+   "wire": "amp.A DIRECT",
+   "kind": "direct",
+   "has_cabinet": true,
+   "allowed_cabinets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "default_cabinet": 26
+  }
+ ],
+ "blocks": {
+  "wah": {
+   "wire_prefix": "wah",
+   "fixed_model": false,
+   "has_enable": true,
+   "models": [
+    {
+     "wire": "wah.CRY WAH",
+     "sweep_targets": [
+      "PEDAL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "wah.CLYDEWAH",
+     "sweep_targets": [
+      "PEDAL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "wah.FULLRANG",
+     "sweep_targets": [
+      "PEDAL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    }
+   ]
+  },
+  "compressor": {
+   "wire_prefix": "cmpr",
+   "fixed_model": false,
+   "has_enable": true,
+   "models": [
+    {
+     "wire": "cmpr.DIGICOMP",
+     "sweep_targets": [
+      "LEVEL",
+      "ATTACK",
+      "TONE",
+      "SUSTAIN"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "cmpr.CS COMP",
+     "sweep_targets": [
+      "LEVEL",
+      "SUSTAIN",
+      "ATTACK"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "cmpr.DYNOCOMP",
+     "sweep_targets": [
+      "OUTPUT",
+      "SENSTVTY"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    }
+   ]
+  },
+  "distortion": {
+   "wire_prefix": "dist",
+   "fixed_model": false,
+   "has_enable": true,
+   "models": [
+    {
+     "wire": "dist.SCREAMER",
+     "sweep_targets": [
+      "DRIVE",
+      "LEVEL",
+      "TONE"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dist.808",
+     "sweep_targets": [
+      "OVERDRIV",
+      "LEVEL",
+      "TONE"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dist.TS MOD",
+     "sweep_targets": [
+      "DRIVE",
+      "LEVEL",
+      "TONE"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dist.SD ODRV",
+     "sweep_targets": [
+      "LEVEL",
+      "DRIVE",
+      "TONE"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dist.OD ODRV",
+     "sweep_targets": [
+      "LEVEL",
+      "OVERDRIV"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dist.SPARKDRV",
+     "sweep_targets": [
+      "GAIN",
+      "TONE",
+      "CLEAN",
+      "VOLUME"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dist.GUY ODRV",
+     "sweep_targets": [
+      "LEVEL",
+      "GAIN"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dist.DOD 250",
+     "sweep_targets": [
+      "GAIN",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dist.REDLINE",
+     "sweep_targets": [
+      "GAIN",
+      "LOW",
+      "HIGH",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dist.AMPDRIVR",
+     "sweep_targets": [
+      "GAIN",
+      "MIDBOOST",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dist.OC DRIVE",
+     "sweep_targets": [
+      "VOLUME",
+      "TONE",
+      "DRIVE"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dist.RODENT",
+     "sweep_targets": [
+      "DIST",
+      "FILTER",
+      "VOLUME"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dist.MX DIST",
+     "sweep_targets": [
+      "OUTPUT",
+      "DIST"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dist.DS DIST",
+     "sweep_targets": [
+      "TONE",
+      "DIST",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dist.GRUNGE",
+     "sweep_targets": [
+      "LOUD",
+      "BUTT",
+      "FACE",
+      "GRUNGE"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dist.ZONE",
+     "sweep_targets": [
+      "GAIN",
+      "MID FREQ",
+      "LEVEL",
+      "LOW",
+      "MID",
+      "HIGH"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dist.DEATH",
+     "sweep_targets": [
+      "LEVEL",
+      "LOW",
+      "MID",
+      "HIGH"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dist.GONKULTR",
+     "sweep_targets": [
+      "SUCK",
+      "SMEAR",
+      "GUNK",
+      "HEAVE"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dist.8TAVIA",
+     "sweep_targets": [
+      "VOLUME",
+      "DRIVE"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dist.FUZZLATR",
+     "sweep_targets": [
+      "FUZZ",
+      "VOLUME",
+      "TONE"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dist.CLASCFUZ",
+     "sweep_targets": [
+      "VOLUME",
+      "TONE",
+      "FUZZ"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dist.FUZZYFAC",
+     "sweep_targets": [
+      "VOLUME",
+      "FUZZ"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dist.BIG PI",
+     "sweep_targets": [
+      "VOLUME",
+      "TONE",
+      "SUSTAIN"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    }
+   ]
+  },
+  "amp": {
+   "wire_prefix": "amp",
+   "fixed_model": false,
+   "has_enable": true,
+   "models": [
+    {
+     "wire": "amp.57 CHAMP",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.57DELUXE",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.59BASSMN",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.62BASSMN",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.65 TWIN",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.65DLUXRV",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.45 JTM",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.68 PLEXI",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.JUMPPANL",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.MASTRVOL",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.800 JCM",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.900 JCM",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.2000 JCM",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.AC15",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.AC30 TB",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.HIWATTAG",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.MARK IIC",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.MARK IV",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.DUALRECT",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.TRIPRECT",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.22CALIBR",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.99LEGACY",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.MATCHC30",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.CHIEF",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.SLDNO100",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.SUPERGRP",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.GA-40",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.OR-120",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.PV 5150",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.RG100",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.JAZZ 120",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.SOLAR100",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.DIG SOLO",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.DIGMETAL",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.DIGBRGHT",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.DIGCHUNK",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.DIGCLEAN",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.DIG GAIN",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.DIGBLUES",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.DIG FUZZ",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.DIGSPANK",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.2101 CLN",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.2101 SAT",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.DIGCRNCH",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.DIGMNSTR",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.DIGTWEED",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.DIGBLACK",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.DIGSTONR",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.DIGDKMTL",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.DIGTRANS",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.DIGBROWN",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.DIG MOSH",
+     "sweep_targets": [
+      "GAIN",
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.DREAD AC",
+     "sweep_targets": [
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.JUMBO AC",
+     "sweep_targets": [
+      "BASS",
+      "MID",
+      "TREBLE",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "amp.A DIRECT",
+     "sweep_targets": [
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    }
+   ]
+  },
+  "eq": {
+   "wire_prefix": "eq",
+   "fixed_model": true,
+   "has_enable": true,
+   "models": [
+    {
+     "wire": "eq.EQ",
+     "sweep_targets": [
+      "LOW FREQ",
+      "MID FREQ",
+      "HIGHFREQ"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    }
+   ]
+  },
+  "gate": {
+   "wire_prefix": "gate",
+   "fixed_model": false,
+   "has_enable": true,
+   "models": [
+    {
+     "wire": "gate.GATE",
+     "sweep_targets": [
+      "THRESHLD",
+      "ATTACK",
+      "RELEASE",
+      "ATTEN"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "gate.SWELL",
+     "sweep_targets": [
+      "ATTACK",
+      "RELEASE",
+      "ATTEN",
+      "SENSTVTY"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    }
+   ]
+  },
+  "volume": {
+   "wire_prefix": "vol",
+   "fixed_model": true,
+   "has_enable": false,
+   "models": [
+    {
+     "wire": "vol.VOLUME",
+     "sweep_targets": [
+      "VOLUME"
+     ],
+     "switch_targets": []
+    }
+   ]
+  },
+  "mod": {
+   "wire_prefix": "mod",
+   "fixed_model": false,
+   "has_enable": true,
+   "models": [
+    {
+     "wire": "mod.CECHORUS",
+     "sweep_targets": [
+      "SPEED",
+      "DEPTH"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.TCCHORUS",
+     "sweep_targets": [
+      "SPEED",
+      "INTENSTY",
+      "WIDTH"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.CHORUS",
+     "sweep_targets": [
+      "SPEED",
+      "DEPTH",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.GLISCHRS",
+     "sweep_targets": [
+      "SPEED",
+      "DEPTH",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.MULTCHRS",
+     "sweep_targets": [
+      "SPEED",
+      "DEPTH",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.VOO DOO",
+     "sweep_targets": [
+      "SPEED",
+      "INTENSTY"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.CLONE",
+     "sweep_targets": [
+      "RATE",
+      "DEPTH"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.FLANGER",
+     "sweep_targets": [
+      "SPEED",
+      "DEPTH",
+      "REGEN",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.TRIGFLNG",
+     "sweep_targets": [
+      "SPEED",
+      "SENSTVTY",
+      "LFOSTART",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.FLTRFLNG",
+     "sweep_targets": [
+      "SPEED",
+      "DEPTH",
+      "REGEN",
+      "FREQ"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.MX FLNGR",
+     "sweep_targets": [
+      "SPEED",
+      "WIDTH",
+      "REGEN",
+      "MANUAL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.EH FLNGR",
+     "sweep_targets": [
+      "RATE",
+      "RANGE",
+      "COLOR"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.AD FLNGR",
+     "sweep_targets": [
+      "SPEED",
+      "ENHANCE",
+      "RANGE",
+      "MANUAL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.PHASER",
+     "sweep_targets": [
+      "SPEED",
+      "DEPTH",
+      "REGEN",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.TRIGPHAS",
+     "sweep_targets": [
+      "SPEED",
+      "SENSTVTY",
+      "LFOSTART",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.MX PHASR",
+     "sweep_targets": [
+      "SPEED",
+      "INTENSTY"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.EH PHASR",
+     "sweep_targets": [
+      "RATE"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.VIBRATO",
+     "sweep_targets": [
+      "SPEED",
+      "DEPTH"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.ROTARY",
+     "sweep_targets": [
+      "SPEED",
+      "INTENSTY",
+      "DOPPLER",
+      "X OVER"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.VIBROPAN",
+     "sweep_targets": [
+      "SPEED",
+      "DEPTH",
+      "VIBPAN"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.UNOVIBE",
+     "sweep_targets": [
+      "VOLUME",
+      "INTENSTY",
+      "SPEED"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.TREMOLO",
+     "sweep_targets": [
+      "SPEED",
+      "DEPTH"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.SCTRTREM",
+     "sweep_targets": [
+      "SPEED",
+      "DEPTH"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.OPTOTREM",
+     "sweep_targets": [
+      "SPEED",
+      "DEPTH"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.BIASTREM",
+     "sweep_targets": [
+      "SPEED",
+      "DEPTH"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.PANNER",
+     "sweep_targets": [
+      "SPEED",
+      "DEPTH"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.ENVFILTR",
+     "sweep_targets": [
+      "SENSTVTY",
+      "RANGE"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.FX25 ENV",
+     "sweep_targets": [
+      "BLEND",
+      "SENSTVTY",
+      "RANGE"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.AUTO YA",
+     "sweep_targets": [
+      "SPEED",
+      "INTENSTY",
+      "RANGE"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.YA YA",
+     "sweep_targets": [
+      "PEDAL",
+      "INTENSTY",
+      "RANGE"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.SYNTHTLK",
+     "sweep_targets": [
+      "ATTACK",
+      "RELEASE",
+      "VOX",
+      "SENSTVTY",
+      "BALANCE"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.STEPFLTR",
+     "sweep_targets": [
+      "SPEED",
+      "INTENSTY"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.WHAMMY",
+     "sweep_targets": [
+      "POSITION",
+      "MIX"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.PITCH",
+     "sweep_targets": [
+      "SHIFT",
+      "MIX"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.DETUNE",
+     "sweep_targets": [
+      "SHIFT",
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.HARMONY",
+     "sweep_targets": [
+      "LEVEL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "mod.OCTAVER",
+     "sweep_targets": [
+      "OCTAVE 1",
+      "OCTAVE 2",
+      "DRY LEVL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    }
+   ]
+  },
+  "delay": {
+   "wire_prefix": "dly",
+   "fixed_model": false,
+   "has_enable": true,
+   "models": [
+    {
+     "wire": "dly.ANALOG",
+     "sweep_targets": [
+      "TIME",
+      "REPEATS",
+      "DLY LEVL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dly.DM DELAY",
+     "sweep_targets": [
+      "REPEATS",
+      "INTENSTY",
+      "ECHO"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dly.DIGITAL",
+     "sweep_targets": [
+      "TIME",
+      "REPEATS",
+      "DLY LEVL",
+      "DUK LEVL",
+      "DUKTHRSH"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dly.MODULATE",
+     "sweep_targets": [
+      "TIME",
+      "REPEATS",
+      "DEPTH",
+      "DLY LEVL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dly.PINGPONG",
+     "sweep_targets": [
+      "TIME",
+      "REPEATS",
+      "DLY LEVL",
+      "DUK LEVL",
+      "DUKTHRSH"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dly.TAPE",
+     "sweep_targets": [
+      "TIME",
+      "REPEATS",
+      "WOW",
+      "DLY LEVL",
+      "FLUTTER"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dly.ECHOPLEX",
+     "sweep_targets": [
+      "TIME",
+      "REPEATS",
+      "VOLUME"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dly.LO FI",
+     "sweep_targets": [
+      "TIME",
+      "REPEATS",
+      "DLY LEVL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "dly.2 TAP",
+     "sweep_targets": [
+      "TIME",
+      "REPEATS",
+      "RATIO",
+      "DLY LEVL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    }
+   ]
+  },
+  "reverb": {
+   "wire_prefix": "rvb",
+   "fixed_model": false,
+   "has_enable": true,
+   "models": [
+    {
+     "wire": "rvb.TWNSPRNG",
+     "sweep_targets": [
+      "REVERB"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "rvb.LEXAMBNC",
+     "sweep_targets": [
+      "PREDELAY",
+      "DECAY",
+      "LIVENESS",
+      "RVB LEVL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "rvb.LEXSTUDO",
+     "sweep_targets": [
+      "PREDELAY",
+      "DECAY",
+      "LIVENESS",
+      "RVB LEVL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "rvb.LEX ROOM",
+     "sweep_targets": [
+      "PREDELAY",
+      "DECAY",
+      "LIVENESS",
+      "RVB LEVL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "rvb.LEX HALL",
+     "sweep_targets": [
+      "PREDELAY",
+      "DECAY",
+      "LIVENESS",
+      "RVB LEVL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    },
+    {
+     "wire": "rvb.EMTPLATE",
+     "sweep_targets": [
+      "PREDELAY",
+      "DECAY",
+      "LIVENESS",
+      "RVB LEVL"
+     ],
+     "switch_targets": [
+      "ENABLE"
+     ]
+    }
+   ]
+  }
+ }
+}

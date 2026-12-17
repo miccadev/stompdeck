@@ -1,0 +1,1102 @@
+{
+  "schema": "stompdeck-device-catalog/1",
+  "about": "Device catalog of Stompdeck Editor: blocks, models and parameters of the unit. Raw values are the integers the unit uses on the wire.",
+  "chain": {"max_blocks": 10, "one_block_per_type": true, "reorderable": true, "amp_position_movable": true},
+  "enums": {
+    "on_bypass": ["Off", "On"],
+    "off_on": ["Off", "On"],
+    "db_m12_p12": ["-12 dB", "-11 dB", "-10 dB", "-9 dB", "-8 dB", "-7 dB", "-6 dB", "-5 dB", "-4 dB", "-3 dB", "-2 dB", "-1 dB", "0 dB", "1 dB", "2 dB", "3 dB", "4 dB", "5 dB", "6 dB", "7 dB", "8 dB", "9 dB", "10 dB", "11 dB", "12 dB"],
+    "db_m6_p12": ["-6 dB", "-5 dB", "-4 dB", "-3 dB", "-2 dB", "-1 dB", "0 dB", "1 dB", "2 dB", "3 dB", "4 dB", "5 dB", "6 dB", "7 dB", "8 dB", "9 dB", "10 dB", "11 dB", "12 dB"],
+    "eq_bw": ["Wide", "Medium", "Narrow"],
+    "waveform": ["Triangle", "Sine", "Square"],
+    "harmonic": ["Odd", "Even"],
+    "whammy_amount": ["+1 oct", "+2 oct", "-2nd", "-2nd rev", "-4th", "-1 oct", "-2 oct", "Dive", "m3 > M3", "2nd > M3", "3rd > 4th", "4th > 5th", "5th > oct", "Mix +1 oct", "Mix -1 oct", "Mix +/-1 oct"],
+    "harmony_amount": ["-1 oct", "-7th", "-6th", "-5th", "-4th", "-3rd", "-2nd", "+2nd", "+3rd", "+4th", "+5th", "+6th", "+7th", "+1 oct"],
+    "key": ["E", "F", "Gb", "G", "Ab", "A", "Bb", "B", "C", "Db", "D", "Eb"],
+    "scale": ["Major", "Minor", "Dorian", "Mixolydian", "Lydian", "Harmonic minor"],
+    "tap_div": ["1/4 triplet", "1/8", "1/8 dotted", "1/4", "1/2"],
+    "chovib": ["Chorus", "Vibrato"],
+    "loose_tight": ["Loose", "Tight"],
+    "hp_lp": ["High-pass", "Low-pass"]
+  },
+  "blocks": [
+    {"block": "wah", "wire_prefix": "wah", "models": [
+      {"display_name": "Cry Wah", "device_address": "CRY WAH", "wire_name": "wah.CRY WAH", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "WAH LEVL", "default": 6, "raw_min": 0, "raw_max": 18, "units": "dB", "enum": "db_m6_p12", "format": {"kind": "linear", "offset": -6.0, "unit": "dB", "bipolar": true}, "measured": true},
+        {"address": "PEDAL", "default": 0, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Clyde Wah", "device_address": "CLYDEWAH", "wire_name": "wah.CLYDEWAH", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "WAH LEVL", "default": 6, "raw_min": 0, "raw_max": 18, "units": "dB", "enum": "db_m6_p12", "format": {"kind": "linear", "offset": -6.0, "unit": "dB", "bipolar": true}, "measured": true},
+        {"address": "PEDAL", "default": 0, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Full Range", "device_address": "FULLRANG", "wire_name": "wah.FULLRANG", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "WAH LEVL", "default": 6, "raw_min": 0, "raw_max": 18, "units": "dB", "enum": "db_m6_p12", "format": {"kind": "linear", "offset": -6.0, "unit": "dB", "bipolar": true}, "measured": true},
+        {"address": "PEDAL", "default": 0, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]}
+    ]},
+    {"block": "compressor", "wire_prefix": "cmpr", "models": [
+      {"display_name": "Main Squeeze", "device_address": "DIGICOMP", "wire_name": "cmpr.DIGICOMP", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "LEVEL", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "ATTACK", "default": 0, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "TONE", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "SUSTAIN", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Blue Compressor", "device_address": "CS COMP", "wire_name": "cmpr.CS COMP", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "LEVEL", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "SUSTAIN", "default": 35, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "ATTACK", "default": 0, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Red Compressor", "device_address": "DYNOCOMP", "wire_name": "cmpr.DYNOCOMP", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "OUTPUT", "default": 99, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "SENSTVTY", "default": 65, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]}
+    ]},
+    {"block": "distortion", "wire_prefix": "dist", "models": [
+      {"display_name": "Screamer", "device_address": "SCREAMER", "wire_name": "dist.SCREAMER", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "DRIVE", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "LEVEL", "default": 65, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "TONE", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Eight-Oh-Eight", "device_address": "808", "wire_name": "dist.808", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "OVERDRIV", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "LEVEL", "default": 60, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "TONE", "default": 90, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "TS Modded", "device_address": "TS MOD", "wire_name": "dist.TS MOD", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "DRIVE", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "LEVEL", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "TONE", "default": 90, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Supreme Overdrive", "device_address": "SD ODRV", "wire_name": "dist.SD ODRV", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "LEVEL", "default": 30, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "DRIVE", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "TONE", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Over Overdrive", "device_address": "OD ODRV", "wire_name": "dist.OD ODRV", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "LEVEL", "default": 45, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "OVERDRIV", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Who Do Drive", "device_address": "SPARKDRV", "wire_name": "dist.SPARKDRV", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 60, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "TONE", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CLEAN", "default": 25, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "VOLUME", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Driven Over", "device_address": "GUY ODRV", "wire_name": "dist.GUY ODRV", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "LEVEL", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "GAIN", "default": 60, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "DOD 250", "device_address": "DOD 250", "wire_name": "dist.DOD 250", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "LEVEL", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Redline", "device_address": "REDLINE", "wire_name": "dist.REDLINE", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 60, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "LOW", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "HIGH", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "LEVEL", "default": 80, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Amp Driver", "device_address": "AMPDRIVR", "wire_name": "dist.AMPDRIVR", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "MIDBOOST", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "LEVEL", "default": 25, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Anxiety Disorder", "device_address": "OC DRIVE", "wire_name": "dist.OC DRIVE", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "VOLUME", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "TONE", "default": 99, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "DRIVE", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "HP LP", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "hp_lp", "measured": true}
+      ]},
+      {"display_name": "Rodent", "device_address": "RODENT", "wire_name": "dist.RODENT", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "DIST", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "FILTER", "default": 30, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "VOLUME", "default": 85, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "MX Distortion", "device_address": "MX DIST", "wire_name": "dist.MX DIST", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "OUTPUT", "default": 80, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "DIST", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Orange Distortion", "device_address": "DS DIST", "wire_name": "dist.DS DIST", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "TONE", "default": 60, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "DIST", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "LEVEL", "default": 32, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Grunge", "device_address": "GRUNGE", "wire_name": "dist.GRUNGE", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "LOUD", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BUTT", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "FACE", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "GRUNGE", "default": 60, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Zone", "device_address": "ZONE", "wire_name": "dist.ZONE", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 60, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "MID FREQ", "default": 50, "raw_min": 0, "raw_max": 99, "units": "Hz", "hz_table": [300, 315, 335, 355, 375, 400, 425, 450, 475, 500, 530, 560, 600, 630, 670, 710, 750, 800, 850, 900, 950, 1000, 1060, 1120, 1180, 1250, 1320, 1400, 1500, 1600, 1700, 1800, 1900, 2000, 2120, 2240, 2360, 2500, 2650, 2800, 3000, 3150, 3350, 3550, 3750, 4000], "measured": true},
+        {"address": "LEVEL", "default": 80, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "LOW", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "MID", "default": 65, "raw_min": 0, "raw_max": 99, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "HIGH", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Death Metal", "device_address": "DEATH", "wire_name": "dist.DEATH", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "LEVEL", "default": 65, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "LOW", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "MID", "default": 50, "raw_min": 0, "raw_max": 99, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "HIGH", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Gonkulator", "device_address": "GONKULTR", "wire_name": "dist.GONKULTR", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SUCK", "default": 80, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "SMEAR", "default": 99, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "GUNK", "default": 99, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "HEAVE", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "8tavia", "device_address": "8TAVIA", "wire_name": "dist.8TAVIA", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "VOLUME", "default": 40, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "DRIVE", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Later Fuzz", "device_address": "FUZZLATR", "wire_name": "dist.FUZZLATR", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "FUZZ", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "VOLUME", "default": 30, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "LOOSETIGHT", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "loose_tight", "measured": true},
+        {"address": "TONE", "default": 85, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "DOD Classic Fuzz", "device_address": "CLASCFUZ", "wire_name": "dist.CLASCFUZ", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "VOLUME", "default": 60, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "TONE", "default": 60, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "FUZZ", "default": 80, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Face Fuzz", "device_address": "FUZZYFAC", "wire_name": "dist.FUZZYFAC", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "VOLUME", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "FUZZ", "default": 90, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Big Pi", "device_address": "BIG PI", "wire_name": "dist.BIG PI", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "VOLUME", "default": 35, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "TONE", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "SUSTAIN", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]}
+    ]},
+    {"block": "volume", "wire_prefix": "vol", "models": [
+      {"display_name": "Volume", "device_address": "VOLUME", "wire_name": "vol.VOLUME", "params": [
+        {"address": "VOLUME", "default": 99, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]}
+    ]},
+    {"block": "eq", "wire_prefix": "eq", "models": [
+      {"display_name": "EQ", "device_address": "EQ", "wire_name": "eq.EQ", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "LOW LEVL", "default": 12, "raw_min": 0, "raw_max": 24, "units": "dB", "enum": "db_m12_p12", "format": {"kind": "linear", "offset": -12.0, "unit": "dB", "bipolar": true}, "measured": true},
+        {"address": "LOW FREQ", "default": 9, "raw_min": 0, "raw_max": 37, "units": "Hz", "hz_table": [60, 63, 67, 71, 75, 80, 85, 90, 95, 100, 106, 112, 118, 125, 132, 140, 150, 160, 170, 180, 190, 200, 212, 224, 236, 250, 265, 280, 300, 315, 335, 355, 375, 400, 425, 450, 475, 500], "measured": true},
+        {"address": "LOW BW", "default": 1, "raw_min": 0, "raw_max": 2, "enum": "eq_bw", "measured": true},
+        {"address": "MID LEVL", "default": 12, "raw_min": 0, "raw_max": 24, "units": "dB", "enum": "db_m12_p12", "format": {"kind": "linear", "offset": -12.0, "unit": "dB", "bipolar": true}, "measured": true},
+        {"address": "MID FREQ", "default": 28, "raw_min": 0, "raw_max": 45, "units": "Hz", "hz_table": [300, 315, 335, 355, 375, 400, 425, 450, 475, 500, 530, 560, 600, 630, 670, 710, 750, 800, 850, 900, 950, 1000, 1060, 1120, 1180, 1250, 1320, 1400, 1500, 1600, 1700, 1800, 1900, 2000, 2120, 2240, 2360, 2500, 2650, 2800, 3000, 3150, 3350, 3550, 3750, 4000], "measured": true},
+        {"address": "MID BW", "default": 1, "raw_min": 0, "raw_max": 2, "enum": "eq_bw", "measured": true},
+        {"address": "HIGHLEVL", "default": 12, "raw_min": 0, "raw_max": 24, "units": "dB", "enum": "db_m12_p12", "format": {"kind": "linear", "offset": -12.0, "unit": "dB", "bipolar": true}, "measured": true},
+        {"address": "HIGHFREQ", "default": 12, "raw_min": 0, "raw_max": 24, "units": "Hz", "hz_table": [2000, 2120, 2240, 2360, 2500, 2650, 2800, 3000, 3150, 3350, 3550, 3750, 4000, 4250, 4500, 4750, 5000, 5300, 5600, 6000, 6300, 6700, 7100, 7500, 8000], "measured": true},
+        {"address": "HIGH BW", "default": 1, "raw_min": 0, "raw_max": 2, "enum": "eq_bw", "measured": true}
+      ]}
+    ]},
+    {"block": "gate", "wire_prefix": "gate", "models": [
+      {"display_name": "Silencer Gate", "device_address": "GATE", "wire_name": "gate.GATE", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "THRESHLD", "default": 40, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "ATTACK", "default": 0, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "RELEASE", "default": 0, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "ATTEN", "default": 99, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Swell", "device_address": "SWELL", "wire_name": "gate.SWELL", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "ATTACK", "default": 99, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "RELEASE", "default": 0, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "ATTEN", "default": 99, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "SENSTVTY", "default": 20, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]}
+    ]},
+    {"block": "mod", "wire_prefix": "mod", "models": [
+      {"display_name": "CE Chorus", "device_address": "CECHORUS", "wire_name": "mod.CECHORUS", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SPEED", "default": 15, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "DEPTH", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Danish Chorus", "device_address": "TCCHORUS", "wire_name": "mod.TCCHORUS", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SPEED", "default": 25, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "INTENSTY", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "WIDTH", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Pearl Chorus", "device_address": "CHORUS", "wire_name": "mod.CHORUS", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SPEED", "default": 20, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "DEPTH", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "LEVEL", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "WAVEFORM", "default": 0, "raw_min": 0, "raw_max": 2, "enum": "waveform", "measured": true}
+      ]},
+      {"display_name": "Glisten Chorus", "device_address": "GLISCHRS", "wire_name": "mod.GLISCHRS", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SPEED", "default": 20, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "DEPTH", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "LEVEL", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Multi Chorus", "device_address": "MULTCHRS", "wire_name": "mod.MULTCHRS", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SPEED", "default": 20, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "DEPTH", "default": 80, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "LEVEL", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "WAVEFORM", "default": 0, "raw_min": 0, "raw_max": 2, "enum": "waveform", "measured": true}
+      ]},
+      {"display_name": "Who Do Chorus", "device_address": "VOO DOO", "wire_name": "mod.VOO DOO", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SPEED", "default": 15, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "INTENSTY", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Clone Chorus", "device_address": "CLONE", "wire_name": "mod.CLONE", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "RATE", "default": 15, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "DEPTH", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Flanger", "device_address": "FLANGER", "wire_name": "mod.FLANGER", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SPEED", "default": 20, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "DEPTH", "default": 20, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "REGEN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "LEVEL", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "WAVEFORM", "default": 0, "raw_min": 0, "raw_max": 2, "enum": "waveform", "measured": true}
+      ]},
+      {"display_name": "Triggered Flanger", "device_address": "TRIGFLNG", "wire_name": "mod.TRIGFLNG", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SPEED", "default": 20, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "SENSTVTY", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "LFOSTART", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "LEVEL", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Filter Flange", "device_address": "FLTRFLNG", "wire_name": "mod.FLTRFLNG", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SPEED", "default": 55, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "DEPTH", "default": 10, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "REGEN", "default": 90, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "FREQ", "default": 60, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "MX Flanger", "device_address": "MX FLNGR", "wire_name": "mod.MX FLNGR", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SPEED", "default": 30, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "WIDTH", "default": 85, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "REGEN", "default": 80, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "MANUAL", "default": 65, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "EH Flanger", "device_address": "EH FLNGR", "wire_name": "mod.EH FLNGR", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "RATE", "default": 15, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "RANGE", "default": 45, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "COLOR", "default": 99, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "AD Flanger", "device_address": "AD FLNGR", "wire_name": "mod.AD FLNGR", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SPEED", "default": 55, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "ENHANCE", "default": 85, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "RANGE", "default": 35, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "MANUAL", "default": 0, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "HARMONIC", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "harmonic", "measured": true}
+      ]},
+      {"display_name": "Phaser Beam", "device_address": "PHASER", "wire_name": "mod.PHASER", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SPEED", "default": 20, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "DEPTH", "default": 80, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "REGEN", "default": 60, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "LEVEL", "default": 60, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "WAVEFORM", "default": 1, "raw_min": 0, "raw_max": 2, "enum": "waveform", "measured": true}
+      ]},
+      {"display_name": "Triggered Phaser", "device_address": "TRIGPHAS", "wire_name": "mod.TRIGPHAS", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SPEED", "default": 20, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "SENSTVTY", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "LFOSTART", "default": 60, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "LEVEL", "default": 60, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "MX Phaser", "device_address": "MX PHASR", "wire_name": "mod.MX PHASR", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SPEED", "default": 30, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "INTENSTY", "default": 2, "raw_min": 0, "raw_max": 3, "format": {"kind": "linear", "offset": 1.0}, "measured": true}
+      ]},
+      {"display_name": "Stone Phase", "device_address": "EH PHASR", "wire_name": "mod.EH PHASR", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "COLOR", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "off_on", "measured": true},
+        {"address": "RATE", "default": 25, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Vibrato", "device_address": "VIBRATO", "wire_name": "mod.VIBRATO", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SPEED", "default": 55, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "DEPTH", "default": 25, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Rotator", "device_address": "ROTARY", "wire_name": "mod.ROTARY", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SPEED", "default": 45, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "INTENSTY", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "DOPPLER", "default": 25, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "X OVER", "default": 99, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Vibro-pan", "device_address": "VIBROPAN", "wire_name": "mod.VIBROPAN", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SPEED", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "DEPTH", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "VIBPAN", "default": 25, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "WAVEFORM", "default": 1, "raw_min": 0, "raw_max": 2, "enum": "waveform", "measured": true}
+      ]},
+      {"display_name": "Uno-vibe", "device_address": "UNOVIBE", "wire_name": "mod.UNOVIBE", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "VOLUME", "default": 80, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "INTENSTY", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "SPEED", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CHOVIB", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "chovib", "measured": true}
+      ]},
+      {"display_name": "Tremolo", "device_address": "TREMOLO", "wire_name": "mod.TREMOLO", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SPEED", "default": 45, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "DEPTH", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "WAVEFORM", "default": 0, "raw_min": 0, "raw_max": 2, "enum": "waveform", "measured": true}
+      ]},
+      {"display_name": "Scatter Tremolo", "device_address": "SCTRTREM", "wire_name": "mod.SCTRTREM", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SPEED", "default": 55, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "DEPTH", "default": 99, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Opto Tremolo", "device_address": "OPTOTREM", "wire_name": "mod.OPTOTREM", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SPEED", "default": 35, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "DEPTH", "default": 99, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Bias Tremolo", "device_address": "BIASTREM", "wire_name": "mod.BIASTREM", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SPEED", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "DEPTH", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Panner", "device_address": "PANNER", "wire_name": "mod.PANNER", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SPEED", "default": 10, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "DEPTH", "default": 99, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "WAVEFORM", "default": 0, "raw_min": 0, "raw_max": 2, "enum": "waveform", "measured": true}
+      ]},
+      {"display_name": "Envelope Filter", "device_address": "ENVFILTR", "wire_name": "mod.ENVFILTR", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SENSTVTY", "default": 30, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "RANGE", "default": 60, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "DOD 440", "device_address": "FX25 ENV", "wire_name": "mod.FX25 ENV", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "BLEND", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "SENSTVTY", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "RANGE", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Auto Ya", "device_address": "AUTO YA", "wire_name": "mod.AUTO YA", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SPEED", "default": 40, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "INTENSTY", "default": 80, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "RANGE", "default": 17, "raw_min": 0, "raw_max": 49, "measured": true}
+      ]},
+      {"display_name": "Ya Ya", "device_address": "YA YA", "wire_name": "mod.YA YA", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "PEDAL", "default": 90, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "INTENSTY", "default": 90, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "RANGE", "default": 30, "raw_min": 0, "raw_max": 49, "measured": true}
+      ]},
+      {"display_name": "Synth Talk", "device_address": "SYNTHTLK", "wire_name": "mod.SYNTHTLK", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "ATTACK", "default": 30, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "RELEASE", "default": 99, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "VOX", "default": 60, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "SENSTVTY", "default": 65, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BALANCE", "default": 99, "raw_min": 0, "raw_max": 198, "format": {"kind": "pan", "center": 99}, "measured": true}
+      ]},
+      {"display_name": "Step Filter", "device_address": "STEPFLTR", "wire_name": "mod.STEPFLTR", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SPEED", "default": 71, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "INTENSTY", "default": 15, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Whammy", "device_address": "WHAMMY", "wire_name": "mod.WHAMMY", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "POSITION", "default": 99, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "AMOUNT", "default": 0, "raw_min": 0, "raw_max": 15, "enum": "whammy_amount", "measured": true},
+        {"address": "MIX", "default": 99, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Pitch", "device_address": "PITCH", "wire_name": "mod.PITCH", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SHIFT", "default": 31, "raw_min": 0, "raw_max": 48, "units": "st", "format": {"kind": "linear", "offset": -24.0, "unit": "st", "bipolar": true}, "measured": true},
+        {"address": "MIX", "default": 40, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Detune", "device_address": "DETUNE", "wire_name": "mod.DETUNE", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "SHIFT", "default": 12, "raw_min": 0, "raw_max": 48, "units": "ct", "format": {"kind": "linear", "offset": -24.0, "unit": "ct", "bipolar": true}, "measured": true},
+        {"address": "LEVEL", "default": 99, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Harmony", "device_address": "HARMONY", "wire_name": "mod.HARMONY", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "AMOUNT", "default": 8, "raw_min": 0, "raw_max": 13, "enum": "harmony_amount", "measured": true},
+        {"address": "KEY", "default": 5, "raw_min": 0, "raw_max": 11, "enum": "key", "measured": true},
+        {"address": "SCALE", "default": 0, "raw_min": 0, "raw_max": 5, "enum": "scale", "measured": true},
+        {"address": "LEVEL", "default": 40, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Octaver", "device_address": "OCTAVER", "wire_name": "mod.OCTAVER", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "OCTAVE 1", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "OCTAVE 2", "default": 0, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "DRY LEVL", "default": 99, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]}
+    ]},
+    {"block": "delay", "wire_prefix": "dly", "models": [
+      {"display_name": "Analog Delay", "device_address": "ANALOG", "wire_name": "dly.ANALOG", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "TIME", "default": 340, "raw_min": 0, "raw_max": 5000, "units": "ms", "format": {"kind": "linear", "scale": 0.001, "decimals": 3, "unit": "s"}, "measured": true},
+        {"address": "REPEATS", "default": 25, "raw_min": 0, "raw_max": 100, "format": {"kind": "hold", "hold_at": 100}, "measured": true},
+        {"address": "DLY LEVL", "default": 35, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "TAP DIV", "default": 3, "raw_min": 0, "raw_max": 4, "enum": "tap_div", "measured": true}
+      ]},
+      {"display_name": "DM Delay", "device_address": "DM DELAY", "wire_name": "dly.DM DELAY", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "REPEATS", "default": 276, "raw_min": 0, "raw_max": 286, "units": "ms", "format": {"kind": "linear", "offset": 24.0, "unit": "ms"}, "measured": true},
+        {"address": "INTENSTY", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "ECHO", "default": 60, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Digital Delay", "device_address": "DIGITAL", "wire_name": "dly.DIGITAL", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "TIME", "default": 500, "raw_min": 0, "raw_max": 5000, "units": "ms", "format": {"kind": "linear", "scale": 0.001, "decimals": 3, "unit": "s"}, "measured": true},
+        {"address": "REPEATS", "default": 25, "raw_min": 0, "raw_max": 100, "format": {"kind": "hold", "hold_at": 100}, "measured": true},
+        {"address": "DLY LEVL", "default": 25, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "DUK LEVL", "default": 0, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "DUKTHRSH", "default": 40, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "TAP DIV", "default": 3, "raw_min": 0, "raw_max": 4, "enum": "tap_div", "measured": true}
+      ]},
+      {"display_name": "Modulated Delay", "device_address": "MODULATE", "wire_name": "dly.MODULATE", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "TIME", "default": 390, "raw_min": 0, "raw_max": 4990, "units": "ms", "format": {"kind": "linear", "scale": 0.001, "offset": 0.01, "decimals": 3, "unit": "s"}, "measured": true},
+        {"address": "REPEATS", "default": 30, "raw_min": 0, "raw_max": 100, "format": {"kind": "hold", "hold_at": 100}, "measured": true},
+        {"address": "DEPTH", "default": 40, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "DLY LEVL", "default": 30, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "TAP DIV", "default": 3, "raw_min": 0, "raw_max": 4, "enum": "tap_div", "measured": true}
+      ]},
+      {"display_name": "Ping Pong Delay", "device_address": "PINGPONG", "wire_name": "dly.PINGPONG", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "TIME", "default": 750, "raw_min": 0, "raw_max": 5000, "units": "ms", "format": {"kind": "linear", "scale": 0.001, "decimals": 3, "unit": "s"}, "measured": true},
+        {"address": "REPEATS", "default": 20, "raw_min": 0, "raw_max": 100, "format": {"kind": "hold", "hold_at": 100}, "measured": true},
+        {"address": "DLY LEVL", "default": 35, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "DUK LEVL", "default": 0, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "TAP DIV", "default": 3, "raw_min": 0, "raw_max": 4, "enum": "tap_div", "measured": true},
+        {"address": "DUKTHRSH", "default": 40, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Tape Delay", "device_address": "TAPE", "wire_name": "dly.TAPE", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "TIME", "default": 290, "raw_min": 0, "raw_max": 4990, "units": "ms", "format": {"kind": "linear", "scale": 0.001, "offset": 0.01, "decimals": 3, "unit": "s"}, "measured": true},
+        {"address": "REPEATS", "default": 30, "raw_min": 0, "raw_max": 100, "format": {"kind": "hold", "hold_at": 100}, "measured": true},
+        {"address": "WOW", "default": 1, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "DLY LEVL", "default": 35, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "FLUTTER", "default": 1, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "TAP DIV", "default": 3, "raw_min": 0, "raw_max": 4, "enum": "tap_div", "measured": true}
+      ]},
+      {"display_name": "Echo Flex", "device_address": "ECHOPLEX", "wire_name": "dly.ECHOPLEX", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "TIME", "default": 260, "raw_min": 0, "raw_max": 760, "units": "ms", "format": {"kind": "linear", "scale": 0.001, "offset": 0.11, "decimals": 3, "unit": "s"}, "measured": true},
+        {"address": "REPEATS", "default": 20, "raw_min": 0, "raw_max": 99, "format": {"kind": "hold", "hold_at": 100}, "measured": true},
+        {"address": "VOLUME", "default": 35, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "TAP DIV", "default": 3, "raw_min": 0, "raw_max": 4, "enum": "tap_div", "measured": true}
+      ]},
+      {"display_name": "Lo Fi Delay", "device_address": "LO FI", "wire_name": "dly.LO FI", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "TIME", "default": 400, "raw_min": 0, "raw_max": 5000, "units": "ms", "format": {"kind": "linear", "scale": 0.001, "decimals": 3, "unit": "s"}, "measured": true},
+        {"address": "REPEATS", "default": 35, "raw_min": 0, "raw_max": 99, "format": {"kind": "hold", "hold_at": 100}, "measured": true},
+        {"address": "DLY LEVL", "default": 35, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "TAP DIV", "default": 3, "raw_min": 0, "raw_max": 4, "enum": "tap_div", "measured": true}
+      ]},
+      {"display_name": "2-Tap Delay", "device_address": "2 TAP", "wire_name": "dly.2 TAP", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "TIME", "default": 1000, "raw_min": 0, "raw_max": 5000, "units": "ms", "format": {"kind": "linear", "scale": 0.001, "decimals": 3, "unit": "s"}, "measured": true},
+        {"address": "REPEATS", "default": 30, "raw_min": 0, "raw_max": 100, "format": {"kind": "hold", "hold_at": 100}, "measured": true},
+        {"address": "RATIO", "default": 37, "raw_min": 0, "raw_max": 99, "units": "%", "format": {"kind": "linear", "offset": 1.0, "unit": "%"}, "measured": true},
+        {"address": "DLY LEVL", "default": 35, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "TAP DIV", "default": 3, "raw_min": 0, "raw_max": 4, "enum": "tap_div", "measured": true}
+      ]}
+    ]},
+    {"block": "reverb", "wire_prefix": "rvb", "models": [
+      {"display_name": "Spring Reverb", "device_address": "TWNSPRNG", "wire_name": "rvb.TWNSPRNG", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "REVERB", "default": 33, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Lexicon Ambience", "device_address": "LEXAMBNC", "wire_name": "rvb.LEXAMBNC", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "PREDELAY", "default": 0, "raw_min": 0, "raw_max": 15, "units": "ms", "format": {"kind": "linear", "scale": 10.0, "unit": "ms"}, "measured": true},
+        {"address": "DECAY", "default": 30, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "LIVENESS", "default": 40, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "RVB LEVL", "default": 40, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Lexicon Studio", "device_address": "LEXSTUDO", "wire_name": "rvb.LEXSTUDO", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "PREDELAY", "default": 1, "raw_min": 0, "raw_max": 15, "units": "ms", "format": {"kind": "linear", "scale": 10.0, "unit": "ms"}, "measured": true},
+        {"address": "DECAY", "default": 60, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "LIVENESS", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "RVB LEVL", "default": 35, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Lexicon Room", "device_address": "LEX ROOM", "wire_name": "rvb.LEX ROOM", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "PREDELAY", "default": 1, "raw_min": 0, "raw_max": 15, "units": "ms", "format": {"kind": "linear", "scale": 10.0, "unit": "ms"}, "measured": true},
+        {"address": "DECAY", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "LIVENESS", "default": 80, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "RVB LEVL", "default": 30, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Lexicon Hall", "device_address": "LEX HALL", "wire_name": "rvb.LEX HALL", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "PREDELAY", "default": 5, "raw_min": 0, "raw_max": 15, "units": "ms", "format": {"kind": "linear", "scale": 10.0, "unit": "ms"}, "measured": true},
+        {"address": "DECAY", "default": 40, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "LIVENESS", "default": 40, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "RVB LEVL", "default": 35, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]},
+      {"display_name": "Vintage Plate", "device_address": "EMTPLATE", "wire_name": "rvb.EMTPLATE", "params": [
+        {"address": "ENABLE", "default": 0, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "PREDELAY", "default": 0, "raw_min": 0, "raw_max": 15, "units": "ms", "format": {"kind": "linear", "scale": 10.0, "unit": "ms"}, "measured": true},
+        {"address": "DECAY", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "LIVENESS", "default": 80, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "RVB LEVL", "default": 30, "raw_min": 0, "raw_max": 99, "measured": true}
+      ]}
+    ]},
+    {"block": "cabinet", "models": [
+      {"display_name": "1x8: Champ", "device_address": "CHAMP1X8", "cabinet_param_value": 0, "params": []},
+      {"display_name": "1x12: D-Luxe", "device_address": "DLUX1X12", "cabinet_param_value": 1, "params": []},
+      {"display_name": "1x12: LUXREV", "device_address": "DXRV1X12", "cabinet_param_value": 2, "params": []},
+      {"display_name": "1x12: AC British", "device_address": "BRIT1X12", "cabinet_param_value": 3, "params": []},
+      {"display_name": "1x12: GIB-GA", "device_address": "GBSN1X12", "cabinet_param_value": 4, "params": []},
+      {"display_name": "2x12: Bass Man", "device_address": "BMAN2X12", "cabinet_param_value": 5, "params": []},
+      {"display_name": "2x12: Twin", "device_address": "TWIN2X12", "cabinet_param_value": 6, "params": []},
+      {"display_name": "2x12: AC British", "device_address": "BRIT2X12", "cabinet_param_value": 7, "params": []},
+      {"display_name": "2x12: Jazz", "device_address": "JAZZ2X12", "cabinet_param_value": 8, "params": []},
+      {"display_name": "2x15: JBL", "device_address": "JBL 2X15", "cabinet_param_value": 9, "params": []},
+      {"display_name": "4x10: Bass Man", "device_address": "BMAN4X10", "cabinet_param_value": 10, "params": []},
+      {"display_name": "4x12: Classic", "device_address": "CLAS4X12", "cabinet_param_value": 11, "params": []},
+      {"display_name": "4x12: Green", "device_address": "GREN4X12", "cabinet_param_value": 12, "params": []},
+      {"display_name": "4x12: Fane", "device_address": "FANE4X12", "cabinet_param_value": 13, "params": []},
+      {"display_name": "4x12: Boutique", "device_address": "BOTQ4X12", "cabinet_param_value": 14, "params": []},
+      {"display_name": "4x12: V30", "device_address": "VNTG4X12", "cabinet_param_value": 15, "params": []},
+      {"display_name": "4x12: Recto", "device_address": "RECT4X12", "cabinet_param_value": 16, "params": []},
+      {"display_name": "4x12: Solo", "device_address": "SOLO4X12", "cabinet_param_value": 17, "params": []},
+      {"display_name": "2x12: Bright", "device_address": "BRGT2X12", "cabinet_param_value": 18, "params": []},
+      {"display_name": "4x12: Metal", "device_address": "METL4X12", "cabinet_param_value": 19, "params": []},
+      {"display_name": "4x12: Rock", "device_address": "ROCK4X12", "cabinet_param_value": 20, "params": []},
+      {"display_name": "4x12: Alternative", "device_address": "ALTR4X12", "cabinet_param_value": 21, "params": []},
+      {"display_name": "4x12: Vintage", "device_address": "DVTG4X12", "cabinet_param_value": 22, "params": []},
+      {"display_name": "4x12: Chunk", "device_address": "CHNK4X12", "cabinet_param_value": 23, "params": []},
+      {"display_name": "4x12: Spank", "device_address": "SPNK4X12", "cabinet_param_value": 24, "params": []},
+      {"display_name": "2101 Speaker", "device_address": "DIGISPKR", "cabinet_param_value": 25, "params": []},
+      {"display_name": "Direct", "device_address": "C DIRECT", "cabinet_param_value": 26, "params": []}
+    ]},
+    {"block": "amp", "wire_prefix": "amp", "models": [
+      {"display_name": "57 Champion", "device_address": "57 CHAMP", "wire_name": "amp.57 CHAMP", "default_cabinet": "CHAMP1X8", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 65, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 0, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "57 D-Luxe", "device_address": "57DELUXE", "wire_name": "amp.57DELUXE", "default_cabinet": "DLUX1X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 87, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 1, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "59 Bass Man", "device_address": "59BASSMN", "wire_name": "amp.59BASSMN", "default_cabinet": "BMAN4X10", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 65, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 63, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 65, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 10, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "62 Bass Man", "device_address": "62BASSMN", "wire_name": "amp.62BASSMN", "default_cabinet": "BMAN2X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 38, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 5, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "65 FRATERNAL", "device_address": "65 TWIN", "wire_name": "amp.65 TWIN", "default_cabinet": "TWIN2X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 55, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 54, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 6, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "65 D-Luxe Reverb", "device_address": "65DLUXRV", "wire_name": "amp.65DLUXRV", "default_cabinet": "DXRV1X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 36, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 63, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 72, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 2, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "45 JTM", "device_address": "45 JTM", "wire_name": "amp.45 JTM", "default_cabinet": "GREN4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 80, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 59, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 72, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 72, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 12, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "68 Plexi", "device_address": "68 PLEXI", "wire_name": "amp.68 PLEXI", "default_cabinet": "VNTG4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 85, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 90, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 90, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 90, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 15, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Jump Panel", "device_address": "JUMPPANL", "wire_name": "amp.JUMPPANL", "default_cabinet": "GREN4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 90, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 90, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 90, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 12, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Master Volume", "device_address": "MASTRVOL", "wire_name": "amp.MASTRVOL", "default_cabinet": "CLAS4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 90, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 90, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 90, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 90, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 68, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 11, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "800 JCM", "device_address": "800 JCM", "wire_name": "amp.800 JCM", "default_cabinet": "CLAS4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 85, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 38, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 36, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 65, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 11, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "900 JCM", "device_address": "900 JCM", "wire_name": "amp.900 JCM", "default_cabinet": "VNTG4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 90, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 54, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 54, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 68, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 15, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "2000 JCM", "device_address": "2000 JCM", "wire_name": "amp.2000 JCM", "default_cabinet": "CLAS4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 63, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 36, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 65, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 11, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "BRITISH 15", "device_address": "AC15", "wire_name": "amp.AC15", "default_cabinet": "BRIT1X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 80, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 3, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "BRITISH 30", "device_address": "AC30 TB", "wire_name": "amp.AC30 TB", "default_cabinet": "BRIT2X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 40, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 54, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 52, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 7, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Hi Wattage", "device_address": "HIWATTAG", "wire_name": "amp.HIWATTAG", "default_cabinet": "FANE4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 85, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 59, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 50, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 13, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Mark IIC", "device_address": "MARK IIC", "wire_name": "amp.MARK IIC", "default_cabinet": "CLAS4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 85, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 63, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 11, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Mark 4", "device_address": "MARK IV", "wire_name": "amp.MARK IV", "default_cabinet": "RECT4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 35, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 55, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 65, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 16, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Duo Rectified", "device_address": "DUALRECT", "wire_name": "amp.DUALRECT", "default_cabinet": "VNTG4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 80, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 54, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 13, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 76, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 15, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Tri Rectified", "device_address": "TRIPRECT", "wire_name": "amp.TRIPRECT", "default_cabinet": "RECT4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 10, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 60, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 16, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Caliber 22", "device_address": "22CALIBR", "wire_name": "amp.22CALIBR", "default_cabinet": "CHNK4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 80, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 40, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 40, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 40, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 23, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Heritage", "device_address": "99LEGACY", "wire_name": "amp.99LEGACY", "default_cabinet": "VNTG4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 72, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 80, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 15, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Matched 30", "device_address": "MATCHC30", "wire_name": "amp.MATCHC30", "default_cabinet": "VNTG4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 80, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 63, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 15, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Chief", "device_address": "CHIEF", "wire_name": "amp.CHIEF", "default_cabinet": "DVTG4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 80, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 40, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 40, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 55, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 22, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Solo 100", "device_address": "SLDNO100", "wire_name": "amp.SLDNO100", "default_cabinet": "VNTG4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 90, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 90, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 90, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 80, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 15, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Super Group", "device_address": "SUPERGRP", "wire_name": "amp.SUPERGRP", "default_cabinet": "FANE4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 60, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 65, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 13, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "GA-40", "device_address": "GA-40", "wire_name": "amp.GA-40", "default_cabinet": "GBSN1X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 4, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Citrus-120", "device_address": "OR-120", "wire_name": "amp.OR-120", "default_cabinet": "GREN4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 50, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 65, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 12, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "PV 5150", "device_address": "PV 5150", "wire_name": "amp.PV 5150", "default_cabinet": "CLAS4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 11, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "RG100", "device_address": "RG100", "wire_name": "amp.RG100", "default_cabinet": "VNTG4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 60, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 20, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 60, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 80, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 15, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Jazz 120", "device_address": "JAZZ 120", "wire_name": "amp.JAZZ 120", "default_cabinet": "JAZZ2X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 60, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 55, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 8, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Solar 100", "device_address": "SOLAR100", "wire_name": "amp.SOLAR100", "default_cabinet": "JBL 2X15", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 9, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Solo", "device_address": "DIG SOLO", "wire_name": "amp.DIG SOLO", "default_cabinet": "SOLO4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 50, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 50, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 50, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 65, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 17, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Metal", "device_address": "DIGMETAL", "wire_name": "amp.DIGMETAL", "default_cabinet": "METL4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 80, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 50, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 50, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 50, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 55, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 19, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Bright Combo", "device_address": "DIGBRGHT", "wire_name": "amp.DIGBRGHT", "default_cabinet": "BRGT2X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 25, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 18, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Chunk", "device_address": "DIGCHUNK", "wire_name": "amp.DIGCHUNK", "default_cabinet": "CHNK4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 23, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Clean Tube", "device_address": "DIGCLEAN", "wire_name": "amp.DIGCLEAN", "default_cabinet": "TWIN2X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 40, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 50, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 50, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 50, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 80, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 6, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "High Gain", "device_address": "DIG GAIN", "wire_name": "amp.DIG GAIN", "default_cabinet": "VNTG4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 50, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 50, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 50, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 68, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 15, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Blues", "device_address": "DIGBLUES", "wire_name": "amp.DIGBLUES", "default_cabinet": "BMAN2X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 80, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 5, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Fuzz", "device_address": "DIG FUZZ", "wire_name": "amp.DIG FUZZ", "default_cabinet": "FANE4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 13, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Spank", "device_address": "DIGSPANK", "wire_name": "amp.DIGSPANK", "default_cabinet": "SPNK4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 65, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 24, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "2101 Clean", "device_address": "2101 CLN", "wire_name": "amp.2101 CLN", "default_cabinet": "DIGISPKR", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 50, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 50, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 50, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 50, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 85, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 25, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "2101 Saturated", "device_address": "2101 SAT", "wire_name": "amp.2101 SAT", "default_cabinet": "DIGISPKR", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 75, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 50, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 50, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 50, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 85, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 25, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Crunch", "device_address": "DIGCRNCH", "wire_name": "amp.DIGCRNCH", "default_cabinet": "VNTG4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 65, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 15, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Monster", "device_address": "DIGMNSTR", "wire_name": "amp.DIGMNSTR", "default_cabinet": "RECT4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 16, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "TweedFace", "device_address": "DIGTWEED", "wire_name": "amp.DIGTWEED", "default_cabinet": "CHNK4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 80, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 23, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Black Bass", "device_address": "DIGBLACK", "wire_name": "amp.DIGBLACK", "default_cabinet": "BMAN4X10", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 10, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Stoner Rock", "device_address": "DIGSTONR", "wire_name": "amp.DIGSTONR", "default_cabinet": "ALTR4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 65, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 21, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "DarkMetal", "device_address": "DIGDKMTL", "wire_name": "amp.DIGDKMTL", "default_cabinet": "RECT4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 16, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Transistor", "device_address": "DIGTRANS", "wire_name": "amp.DIGTRANS", "default_cabinet": "CHAMP1X8", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 58, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 0, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Brown Sound", "device_address": "DIGBROWN", "wire_name": "amp.DIGBROWN", "default_cabinet": "CLAS4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 90, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 90, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 90, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 60, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 11, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Mosh", "device_address": "DIG MOSH", "wire_name": "amp.DIG MOSH", "default_cabinet": "DVTG4X12", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "GAIN", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 60, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 22, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]},
+      {"display_name": "Dread Acoustic", "device_address": "DREAD AC", "wire_name": "amp.DREAD AC", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 80, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "not_on_unit": true}
+      ]},
+      {"display_name": "Jumbo Acoustic", "device_address": "JUMBO AC", "wire_name": "amp.JUMBO AC", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "BASS", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "MID", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1, "bipolar": true}, "measured": true},
+        {"address": "TREBLE", "default": 45, "raw_min": 0, "raw_max": 90, "format": {"kind": "linear", "scale": 0.1, "offset": 1.0, "decimals": 1}, "measured": true},
+        {"address": "LEVEL", "default": 70, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "not_on_unit": true}
+      ]},
+      {"display_name": "Direct", "device_address": "A DIRECT", "wire_name": "amp.A DIRECT", "default_cabinet": "C DIRECT", "params": [
+        {"address": "ENABLE", "default": 1, "raw_min": 0, "raw_max": 1, "enum": "on_bypass"},
+        {"address": "LEVEL", "default": 99, "raw_min": 0, "raw_max": 99, "measured": true},
+        {"address": "CABINET", "default": 26, "raw_min": 0, "raw_max": 26, "format": {"kind": "cabinet"}, "measured": true}
+      ]}
+    ]}
+  ]
+}

@@ -1,0 +1,117 @@
+{
+ "surface": {
+  "bg0": "#0C0D12",
+  "bg1": "#14161D",
+  "bg2": "#1A1D25",
+  "bg3": "#262A34",
+  "inset": "#0E1015",
+  "console": "#0A0B0F",
+  "titlebar": "#0C0D12",
+  "toolbar": "#111319",
+  "line": "#2B2F3A",
+  "line_soft": "#22252E",
+  "line_row": "#1E2129"
+ },
+ "text": {
+  "hi": "#F3F4F8",
+  "mid": "#A9AFBD",
+  "tertiary": "#8C93A2",
+  "lo": "#6B7180",
+  "disabled": "#4C5260",
+  "on_accent": "#160A03",
+  "on_danger": "#23040A",
+  "on_signal": "#06222B"
+ },
+ "accent": {
+  "base": "#FF6A2B",
+  "light": "#FF8A57",
+  "tint": "rgba(255,106,43,0.12)",
+  "ring": "rgba(255,106,43,0.45)",
+  "glow": "rgba(255,106,43,0.28)"
+ },
+ "signal": {
+  "base": "#3FD8FF",
+  "tint": "rgba(63,216,255,0.14)",
+  "dim": "rgba(63,216,255,0.35)"
+ },
+ "on": {
+  "base": "#3EF08A",
+  "text": "#8DF7B8",
+  "tint": "rgba(62,240,138,0.12)",
+  "ring": "rgba(62,240,138,0.40)",
+  "led_off": "#173322"
+ },
+ "warn": {
+  "base": "#FFB020",
+  "text": "#FFC75A",
+  "tint": "rgba(255,176,32,0.12)",
+  "ring": "rgba(255,176,32,0.35)",
+  "running": "#F5B83D"
+ },
+ "danger": {
+  "base": "#FF4766",
+  "text": "#FFC2CC",
+  "light": "#FF8095",
+  "tint": "rgba(255,71,102,0.10)",
+  "ring": "rgba(255,71,102,0.40)"
+ },
+ "link": {
+  "base": "#B79BFF"
+ },
+ "console_tags": {
+  "TX": "#FF8A57",
+  "RX": "#3FD8FF",
+  "LNK": "#B79BFF",
+  "MSG": "#C4C9D3",
+  "INF": "#3EF08A",
+  "WRN": "#FFB020",
+  "ERR": "#FF4766",
+  "timestamp": "#6B7180",
+  "text": "#C9CED8"
+ },
+ "family": {
+  "wah": "#8B5CF6",
+  "compressor": "#14B8A6",
+  "distortion": "#FF5A36",
+  "amp": "#E8C48A",
+  "cabinet": "#B08A62",
+  "eq": "#C3CAD6",
+  "gate": "#7C8496",
+  "volume": "#F3F4F8",
+  "mod": "#3AA8FF",
+  "delay": "#7FA3CC",
+  "reverb": "#A6E3FF"
+ },
+ "family_text": {
+  "delay": "#9DBBDD",
+  "distortion": "#FF8A6A"
+ },
+ "bypass": {
+  "chain_dot_opacity": 0.28,
+  "gear_filter": "saturate(0.22) brightness(0.60)",
+  "label_text": "#8C93A2"
+ },
+ "knob": {
+  "arc_value": "#FF6A2B",
+  "arc_track_dark": "rgba(255,255,255,0.14)",
+  "arc_track_light": "rgba(0,0,0,0.28)",
+  "badge_bg": "#3FD8FF",
+  "badge_text": "#06222B"
+ },
+ "led": {
+  "green": "#3EF08A",
+  "red": "#FF4766",
+  "amber": "#FFB020",
+  "blue": "#3FD8FF",
+  "off_alpha_hex_suffix": "33"
+ },
+ "board": {
+  "surface_top": "#181B24",
+  "surface_bottom": "#0D0F14",
+  "dot_grid": "rgba(255,255,255,0.045)",
+  "dot_pitch_px": 18,
+  "cable": "#3FD8FF",
+  "cable_gap": "rgba(63,216,255,0.35)",
+  "cable_glow": "rgba(63,216,255,0.55)"
+ }
+}

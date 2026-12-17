@@ -1,0 +1,12 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Stompdeck Editor — rustfmt settings
+# Copyright (C) 2026 Micca Dev
+#
+# Formatting for the whole workspace. Lines run to 110 columns and short items stay on one line.
+#
+# This program is free software: you can redistribute it and/or modify it under the terms of
+# the GNU General Public License, version 3 or (at your option) any later version.
+# See the LICENSE file for details.
+
+max_width = 110
+use_small_heuristics = "Max"

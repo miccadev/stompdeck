@@ -1,0 +1,166 @@
+{
+ "models": [
+  {
+   "index": 0,
+   "cfg": "1x8",
+   "finish": "tweed",
+   "grille": "oxblood"
+  },
+  {
+   "index": 1,
+   "cfg": "1x12",
+   "finish": "tweed",
+   "grille": "oxblood"
+  },
+  {
+   "index": 2,
+   "cfg": "1x12",
+   "finish": "black",
+   "grille": "sparkle"
+  },
+  {
+   "index": 3,
+   "cfg": "1x12",
+   "finish": "cream",
+   "grille": "diamond"
+  },
+  {
+   "index": 4,
+   "cfg": "1x12",
+   "finish": "cream",
+   "grille": "wheat"
+  },
+  {
+   "index": 5,
+   "cfg": "2x12",
+   "finish": "tweed",
+   "grille": "oxblood"
+  },
+  {
+   "index": 6,
+   "cfg": "2x12",
+   "finish": "black",
+   "grille": "sparkle"
+  },
+  {
+   "index": 7,
+   "cfg": "2x12",
+   "finish": "cream",
+   "grille": "diamond"
+  },
+  {
+   "index": 8,
+   "cfg": "2x12",
+   "finish": "graphite",
+   "grille": "basket"
+  },
+  {
+   "index": 9,
+   "cfg": "2x15",
+   "finish": "black",
+   "grille": "basket"
+  },
+  {
+   "index": 10,
+   "cfg": "4x10",
+   "finish": "tweed",
+   "grille": "oxblood"
+  },
+  {
+   "index": 11,
+   "cfg": "4x12",
+   "finish": "black",
+   "grille": "salt"
+  },
+  {
+   "index": 12,
+   "cfg": "4x12",
+   "finish": "black",
+   "grille": "salt"
+  },
+  {
+   "index": 13,
+   "cfg": "4x12",
+   "finish": "black",
+   "grille": "wheat"
+  },
+  {
+   "index": 14,
+   "cfg": "4x12",
+   "finish": "wood",
+   "grille": "wheat"
+  },
+  {
+   "index": 15,
+   "cfg": "4x12",
+   "finish": "black",
+   "grille": "basket"
+  },
+  {
+   "index": 16,
+   "cfg": "4x12",
+   "finish": "mesh",
+   "grille": "mesh"
+  },
+  {
+   "index": 17,
+   "cfg": "4x12",
+   "finish": "black",
+   "grille": "basket"
+  },
+  {
+   "index": 18,
+   "cfg": "2x12",
+   "finish": "graphite",
+   "grille": "sparkle"
+  },
+  {
+   "index": 19,
+   "cfg": "4x12",
+   "finish": "mesh",
+   "grille": "mesh"
+  },
+  {
+   "index": 20,
+   "cfg": "4x12",
+   "finish": "black",
+   "grille": "basket"
+  },
+  {
+   "index": 21,
+   "cfg": "4x12",
+   "finish": "graphite",
+   "grille": "salt"
+  },
+  {
+   "index": 22,
+   "cfg": "4x12",
+   "finish": "wood",
+   "grille": "salt"
+  },
+  {
+   "index": 23,
+   "cfg": "4x12",
+   "finish": "graphite",
+   "grille": "mesh"
+  },
+  {
+   "index": 24,
+   "cfg": "4x12",
+   "finish": "graphite",
+   "grille": "wheat"
+  },
+  {
+   "index": 25,
+   "cfg": "digi",
+   "finish": "graphite",
+   "grille": "basket"
+  },
+  {
+   "index": 26,
+   "cfg": "direct",
+   "finish": "graphite",
+   "grille": "basket"
+  }
+ ]
+}

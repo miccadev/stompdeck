@@ -1,0 +1,48 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Stompdeck Editor — stompdeck-setup crate manifest
+# Copyright (C) 2026 Micca Dev
+#
+# The Windows installer and uninstaller, and the tool that packs the app's release files into it.
+# The install logic is a library so that tests can run it against a temporary folder and an
+# in-memory registry.
+#
+# This program is free software: you can redistribute it and/or modify it under the terms of
+# the GNU General Public License, version 3 or (at your option) any later version.
+# See the LICENSE file for details.
+
+[package]
+name = "stompdeck-setup"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[lib]
+name = "stompdeck_setup"
+path = "src/lib.rs"
+
+# The installer, which also uninstalls when started with `--uninstall`.
+[[bin]]
+name = "stompdeck-setup"
+path = "src/main.rs"
+
+# Appends the app's release files to the installer once both are built.
+[[bin]]
+name = "stompdeck-pack"
+path = "src/bin/pack.rs"
+
+[features]
+# The --screenshot mode that saves one installer screen as a PNG. Release builds and the
+# installer leave it out.
+dev-tools = ["dep:png"]
+
+[dependencies]
+stompdeck-look = { path = "../stompdeck-look" }
+eframe = { version = "0.38", default-features = false, features = ["glow", "accesskit", "default_fonts"] }
+serde_json = "1.0"
+# Compresses the app files the installer carries. png already depends on it.
+miniz_oxide = "0.8"
+# Writes the --screenshot picture in dev-tools builds. eframe already depends on it through image.
+png = { version = "0.18", optional = true }
